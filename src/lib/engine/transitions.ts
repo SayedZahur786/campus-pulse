@@ -61,14 +61,14 @@ export function requiredSubmitters(players: PlayerRow[], round: Pick<RoundRow, '
 }
 
 /**
- * Everyone required has submitted. Needs at least one required *human*: if every human is offline the
- * phase runs on its timer instead of racing through on bot submissions alone.
+ * Everyone required has submitted. Needs at least one online human in the round: if every human is offline
+ * the phase runs on its timer instead of racing through on bot submissions alone.
  */
 async function allRequiredSubmitted(c: Queryable, round: RoundRow, players: PlayerRow[], now: Date): Promise<boolean> {
   const kind = kindForPhase(round.phase);
   if (!kind) return false;
+  if (!participantsOf(players, round).some((p) => !p.is_bot && repo.isOnline(p, now))) return false;
   const required = requiredSubmitters(players, round, round.phase, now);
-  if (!required.some((p) => !p.is_bot)) return false;
   const submitted = new Set(await repo.getSubmitterIds(round.id, kind, c));
   return required.every((p) => submitted.has(p.user_id));
 }
@@ -210,7 +210,7 @@ export interface AdvanceOpts { force?: boolean }
  * Without `force` it requires the timer to be up (500ms grace) or every required player to have submitted.
  * (Host-only checks for `force` live in the route.)
  */
-export async function advance(roundId: string, fromPhase: Phase, opts: AdvanceOpts = {}): Promise<boolean> {
+export async function advance(roundId: string, fromPhase: Phase, opts: AdvanceOpts = {}, depth = 0): Promise<boolean> {
   const effects: Effect[] = [];
   const room = await tx(async (c) => {
     const claimed = await repo.claimRound(c, roundId, fromPhase, ADVANCE_GRACE_MS);
@@ -226,7 +226,26 @@ export async function advance(roundId: string, fromPhase: Phase, opts: AdvanceOp
   if (!room) return false;
   await bumpAndBroadcast(room.id, room.code);
   for (const e of effects) e();
+  await autoAdvance(roundId, depth);
   return true;
+}
+
+/**
+ * After a transition, bots may already have covered every required submission (e.g. the only human is in the
+ * Hot Seat). Re-check once per phase so the room doesn't sit on a full timer. Bounded by the phase count.
+ */
+async function autoAdvance(roundId: string, depth: number): Promise<void> {
+  if (depth >= 4) return;
+  try {
+    const round = await repo.getRound(roundId);
+    if (!round || !kindForPhase(round.phase)) return;
+    const room = await repo.getRoomById(round.room_id);
+    if (!room || room.status !== 'playing') return;
+    const players = await repo.getPlayers(room.id);
+    if (await allRequiredSubmitted(db(), round, players, room.db_now)) await advance(round.id, round.phase, {}, depth + 1);
+  } catch (e) {
+    console.error('[engine] auto-advance check failed', (e as Error).message);
+  }
 }
 
 async function runTransition(c: Queryable, room: RoomRow, round: RoundRow, players: PlayerRow[], effects: Effect[]): Promise<void> {
