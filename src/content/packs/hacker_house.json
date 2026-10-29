@@ -534,7 +534,7 @@
   {
     "id": "hh-pb-005",
     "mode": "pitch_battle",
-    "text": "LinkedIn, but for ___",
+    "text": "LinkedIn, but every post must be a ___",
     "spice": 0,
     "pack": "hacker_house"
   },
@@ -604,7 +604,7 @@
   {
     "id": "hh-pb-015",
     "mode": "pitch_battle",
-    "text": "Airbnb for ___",
+    "text": "Airbnb, but you can only rent out your ___",
     "spice": 0,
     "pack": "hacker_house"
   },

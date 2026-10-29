@@ -16,7 +16,7 @@ export const BLOCKED_WORDS: readonly string[] = [
   'chinky', 'kalua', 'chakka', 'chhakka', 'gandu', 'gaandu',
   // Hindi / Hinglish family & sexual abuse
   'madarchod', 'maderchod', 'madarchood', 'behenchod', 'bhenchod', 'behanchod', 'benchod', 'bhosdi',
-  'bhosdike', 'bhosadike', 'bhosda', 'bhosdiwale', 'chutiya', 'chutiye', 'chutiyapa', 'chut', 'choot',
+  'bhosdike', 'bhosadike', 'bhosda', 'bhosdiwale', 'chutiya', 'chutiye', 'chutiyapa', 'chootiya', 'chutia', 'chootia', 'chut', 'choot',
   'lund', 'lauda', 'lavda', 'lawda', 'laude', 'lavde', 'gaand', 'gand', 'randi', 'randwa', 'raand',
   'harami', 'haramzada', 'haramzadi', 'kutiya', 'jhaant', 'jhant', 'tatte', 'chodu',
   // English explicit sexual / family abuse
@@ -44,5 +44,5 @@ export const BLOCKED_PHRASES: readonly string[] = [
  */
 export const BLOCKED_SUBSTRINGS: readonly string[] = [
   'madarchod', 'maderchod', 'behenchod', 'bhenchod', 'behanchod', 'bhosdi', 'bhosad', 'motherfuck',
-  'chutiy', 'faggot', 'pornhub', 'xvideos',
+  'chutiy', 'chootiy', 'faggot', 'pornhub', 'xvideos',
 ];
