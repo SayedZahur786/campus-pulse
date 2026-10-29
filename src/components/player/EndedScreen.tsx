@@ -1,6 +1,6 @@
 // OWNER: S2. End of game: my rank, AI wrap line, swipeable awards, share, rematch.
 'use client';
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useState } from 'react';
 import Link from 'next/link';
 import { useRouter } from 'next/navigation';
 import { motion } from 'motion/react';
@@ -25,7 +25,6 @@ export function EndedScreen({ state, actions }: { state: RoomState; actions: Pla
   const rematchCode = state.room.rematchCode;
   const [rematching, setRematching] = useState(false);
   const [slide, setSlide] = useState(0);
-  const carousel = useRef<HTMLDivElement>(null);
   const byId = new Map(state.players.map((p, i) => [p.id, { p, i }]));
 
   useEffect(() => {
@@ -99,7 +98,6 @@ export function EndedScreen({ state, actions }: { state: RoomState; actions: Pla
         {awards.length > 0 && (
           <div>
             <div
-              ref={carousel}
               className="-mx-4 flex snap-x snap-mandatory gap-3 overflow-x-auto px-4 pb-2 [scrollbar-width:none]"
               onScroll={(e) => {
                 const el = e.currentTarget;
@@ -114,12 +112,12 @@ export function EndedScreen({ state, actions }: { state: RoomState; actions: Pla
                   <div
                     key={a.id}
                     className={cn(
-                      'flex w-[78%] shrink-0 snap-center flex-col items-center gap-2 rounded-3xl bg-surface p-4 text-center ring-1 ring-border',
+                      'flex w-[78%] shrink-0 snap-center flex-col items-center gap-1 rounded-3xl bg-surface p-3 text-center ring-1 ring-border',
                       a.playerId === me?.id && 'ring-2 ring-yellow',
                     )}
                     data-testid="award-card"
                   >
-                    <span className="text-5xl">{a.emoji}</span>
+                    <span className="text-4xl">{a.emoji}</span>
                     <span className="font-display text-lg font-bold">{a.title}</span>
                     {who && (
                       <span className="flex items-center gap-2 font-semibold">

@@ -33,7 +33,7 @@ export function RoundHeader({ state, secondsLeft }: { state: RoomState; secondsL
           {me && <> · {me.score} pts{me.hasCow && ' 🐄'}</>}
         </div>
       </div>
-      {round.phase !== 'reveal' && <Countdown seconds={secondsLeft} total={phaseTotal(round.mode, round.phase)} size={48} />}
+      {round.phase !== 'reveal' && round.phase !== 'intro' && <Countdown seconds={secondsLeft} total={phaseTotal(round.mode, round.phase)} size={48} />}
     </header>
   );
 }

@@ -95,6 +95,11 @@ export function pickScreen(state: RoomState, localSubmitted: ReadonlySet<string>
   return round.family === 'pick_player' ? 'pick' : 'ballot';
 }
 
+/** Countdown value safe to render: null for missing or invalid (NaN) timers. */
+export function safeSeconds(s: number | null): number | null {
+  return s !== null && Number.isFinite(s) ? Math.max(0, s) : null;
+}
+
 export const ADVANCE_RETRY_MS = 4000;
 
 /** Fire /advance once when the timer hits zero; retry only if the phase is still stuck after a cooldown. */
@@ -123,7 +128,10 @@ export function phaseTotal(mode: ModeId, phase: Phase): number {
 
 export function vibrate(ms: number | number[]): void {
   try {
-    if (typeof navigator !== 'undefined' && 'vibrate' in navigator) navigator.vibrate(ms);
+    if (typeof navigator === 'undefined' || !('vibrate' in navigator)) return;
+    // Chrome logs an error for vibrate() before the first tap; skip until the user has interacted.
+    if (navigator.userActivation && !navigator.userActivation.hasBeenActive) return;
+    navigator.vibrate(ms);
   } catch {
     // Haptics are best-effort.
   }

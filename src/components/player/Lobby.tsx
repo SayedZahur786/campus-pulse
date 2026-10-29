@@ -195,7 +195,7 @@ export function Lobby({
       )}
 
       <Dialog open={kickTarget !== null} onOpenChange={(o) => !o && setKickTarget(null)}>
-        <DialogContent>
+        <DialogContent className="font-sans">
           <DialogHeader>
             <DialogTitle>Kick {kickTarget?.nickname}?</DialogTitle>
             <DialogDescription>They&apos;ll be removed from this room.</DialogDescription>
@@ -263,7 +263,7 @@ function SettingsDialog({
 
   return (
     <Dialog open={open} onOpenChange={onOpenChange}>
-      <DialogContent className="max-h-[90dvh] overflow-y-auto">
+      <DialogContent className="max-h-[90dvh] overflow-y-auto font-sans">
         <DialogHeader>
           <DialogTitle>Game settings</DialogTitle>
         </DialogHeader>

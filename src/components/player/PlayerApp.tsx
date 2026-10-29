@@ -11,7 +11,7 @@ import { getExtraFixture } from '@/lib/mock/extra-s2';
 import { useRoom } from '@/lib/realtime/useRoom';
 import { EndedScreen } from './EndedScreen';
 import { Lobby } from './Lobby';
-import { phaseKey, pickScreen, shouldAutoAdvance, type Screen } from './logic';
+import { phaseKey, pickScreen, safeSeconds, shouldAutoAdvance, type Screen } from './logic';
 import { RevealScreen } from './RevealScreen';
 import {
   BallotVote, IntroScreen, PickPlayerVote, PredictAnswer, SpectatorScreen, SubjectWait, WaitingScreen, WriteAnswer,
@@ -26,7 +26,7 @@ export function PlayerApp({ code }: { code: string }) {
   const extra = mockKey ? getExtraFixture(mockKey) : null;
   const state = extra ?? room.state;
   const error = extra ? undefined : room.error;
-  const secondsLeft = extra ? null : room.secondsLeft;
+  const secondsLeft = extra ? null : safeSeconds(room.secondsLeft);
   const mock = mockKey !== null;
   const actions = usePlayerActions(code, mock, room.refresh);
 
@@ -60,7 +60,7 @@ export function PlayerApp({ code }: { code: string }) {
   }, []);
 
   return (
-    <main className="relative h-dvh overflow-hidden" style={{ paddingTop: 'env(safe-area-inset-top)' }}>
+    <main className="relative h-dvh overflow-hidden font-sans" style={{ paddingTop: 'env(safe-area-inset-top)' }}>
       {error && state && (
         <div
           className="pointer-events-none absolute top-[max(0.5rem,env(safe-area-inset-top))] left-1/2 z-50 -translate-x-1/2 rounded-full bg-yellow px-3 py-1 text-xs font-bold text-black shadow-lg"

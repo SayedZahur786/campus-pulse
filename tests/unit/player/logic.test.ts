@@ -80,3 +80,13 @@ describe('player logic', () => {
     expect(shouldAutoAdvance({ secondsLeft: 0, key: 'r:vote', attempts, now: 2000, inRoom: true })).toBe(true);
   });
 });
+
+describe('safeSeconds', () => {
+  it('hides invalid timers', async () => {
+    const { safeSeconds } = await import('@/components/player/logic');
+    expect(safeSeconds(Number.NaN)).toBeNull();
+    expect(safeSeconds(null)).toBeNull();
+    expect(safeSeconds(-2)).toBe(0);
+    expect(safeSeconds(7)).toBe(7);
+  });
+});

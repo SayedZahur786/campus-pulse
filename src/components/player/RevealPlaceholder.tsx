@@ -87,6 +87,17 @@ function Body({ reveal, find, meId, subjectId }: { reveal: RevealPayload; find: 
           <p className="text-center font-display text-lg font-bold">
             {reveal.majorityLabel ? <>The herd says <span className="text-yellow">{reveal.majorityLabel}</span></> : 'No majority. Nobody scores 🤷'}
           </p>
+          {cow && (
+            <motion.p
+              initial={{ y: -40, opacity: 0 }}
+              animate={{ y: 0, opacity: 1 }}
+              transition={{ type: 'spring', delay: 0.6 }}
+              className="rounded-2xl bg-pink/20 p-3 text-center font-bold text-pink"
+              data-testid="cow"
+            >
+              🐄 Pink cow goes to {cow.player.nickname}!
+            </motion.p>
+          )}
           <ul className="flex flex-col gap-2">
             {clusters.map((c, i) => (
               <motion.li
@@ -108,17 +119,6 @@ function Body({ reveal, find, meId, subjectId }: { reveal: RevealPayload; find: 
               </motion.li>
             ))}
           </ul>
-          {cow && (
-            <motion.p
-              initial={{ y: -40, opacity: 0 }}
-              animate={{ y: 0, opacity: 1 }}
-              transition={{ type: 'spring', delay: 0.6 }}
-              className="rounded-2xl bg-pink/20 p-3 text-center font-bold text-pink"
-              data-testid="cow"
-            >
-              🐄 Pink cow goes to {cow.player.nickname}!
-            </motion.p>
-          )}
         </div>
       );
     }
