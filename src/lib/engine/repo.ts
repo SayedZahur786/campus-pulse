@@ -196,12 +196,13 @@ export async function touchLastSeen(roomId: string, userId: string, throttleMs: 
 
 /** Add score deltas and merged stats in one statement per player. */
 export async function applyDeltas(c: Queryable, roomId: string, rows: { userId: string; delta: number; stats: PlayerStats }[]): Promise<void> {
-  for (const r of rows) {
-    await c.query(
-      `update room_players set score = score + $3, stats = $4 where room_id = $1 and user_id = $2`,
-      [roomId, r.userId, r.delta, json(r.stats)],
-    );
-  }
+  if (!rows.length) return;
+  await c.query(
+    `update room_players p set score = p.score + x.delta, stats = x.stats
+       from jsonb_to_recordset($2::jsonb) as x(user_id uuid, delta int, stats jsonb)
+      where p.room_id = $1 and p.user_id = x.user_id`,
+    [roomId, json(rows.map((r) => ({ user_id: r.userId, delta: r.delta, stats: r.stats })))],
+  );
 }
 
 /** Give the pink cow to `userId`; everyone else in the room loses it (one holder at a time). */
@@ -343,6 +344,43 @@ export async function insertSubmission(c: Queryable, s: {
 export async function flagSubmissions(c: Queryable, ids: string[]): Promise<void> {
   if (!ids.length) return;
   await c.query(`update submissions set flagged = true where id = any($1::uuid[])`, [ids]);
+}
+
+// ---------- state snapshot (the /state hot path: one round trip) ----------
+
+export interface Snapshot {
+  room: RoomRow;
+  round: RoundRow | null;
+  players: PlayerRow[];
+  submittedIds: string[];
+}
+
+const toDate = (v: unknown): Date => (v instanceof Date ? v : new Date(String(v)));
+
+/** Room + current round + active players + current-phase submitter ids in a single query. */
+export async function getSnapshot(code: string, c?: Queryable): Promise<Snapshot | null> {
+  const { rows } = await q(c).query<{ room: Record<string, unknown> | null; round: Record<string, unknown> | null;
+    players: Record<string, unknown>[]; submitted: string[] }>(
+    `with r as (select ${ROOM_COLS} from rooms where code = $1),
+          rd as (select ${ROUND_COLS} from rounds where room_id = (select id from r) and idx = (select round_idx from r))
+     select (select to_jsonb(r) from r) as room,
+            (select to_jsonb(rd) from rd) as round,
+            (select coalesce(jsonb_agg(to_jsonb(p) order by p.joined_at, p.user_id), '[]'::jsonb)
+               from (select ${PLAYER_COLS} from room_players where room_id = (select id from r) and not kicked) p) as players,
+            (select coalesce(jsonb_agg(s.user_id order by s.created_at, s.user_id), '[]'::jsonb)
+               from submissions s join rd on s.round_id = rd.id
+              where s.kind = case rd.phase when 'answer' then 'answer' when 'vote' then 'vote' end) as submitted`,
+    [code.trim().toUpperCase()],
+  );
+  const row = rows[0];
+  if (!row?.room) return null;
+  const room = { ...row.room, created_at: toDate(row.room.created_at), db_now: toDate(row.room.db_now) } as unknown as RoomRow;
+  const round = row.round
+    ? ({ ...row.round, created_at: toDate(row.round.created_at),
+        phase_ends_at: row.round.phase_ends_at ? toDate(row.round.phase_ends_at) : null } as unknown as RoundRow)
+    : null;
+  const players = row.players.map((p) => ({ ...p, last_seen: toDate(p.last_seen), joined_at: toDate(p.joined_at) }) as unknown as PlayerRow);
+  return { room, round, players, submittedIds: row.submitted };
 }
 
 // ---------- cleanup (tests only) ----------

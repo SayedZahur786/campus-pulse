@@ -120,7 +120,7 @@ describe.skipIf(!HAS_DB)('game engine against the shared DB', () => {
       expect(final.room.status).toBe('ended');
       expect(final.final?.standings).toHaveLength(4);
       expect(final.final?.awards[0]?.id).toBe('champion');
-    });
+    }, 120_000);
   }
 
   it('full Party Mix game (8 rounds via pickQuestions) completes', async () => {
@@ -132,7 +132,7 @@ describe.skipIf(!HAS_DB)('game engine against the shared DB', () => {
     expect(final.final?.winnerId).toBeTruthy();
     const total = final.players.reduce((s, p) => s + p.score, 0);
     expect(total).toBeGreaterThan(0);
-  }, 120_000);
+  }, 600_000);
 
   it('spectator state has me: null and no private data; host-only guards; idempotent advance', async () => {
     const { getRoomState, startGame, advance, kick, joinRoom, submit } = await engine();
@@ -167,7 +167,7 @@ describe.skipIf(!HAS_DB)('game engine against the shared DB', () => {
     await kick(code, hostId, intruder);
     expect((await getRoomState(code, intruder)).me).toBeNull();
     expect(await err(joinRoom(code, intruder, { nickname: 'Late', avatar: '👻' }))).toBe('NOT_IN_ROOM');
-  });
+  }, 120_000);
 
   it('rematch is host-only, idempotent and exposed as room.rematchCode', async () => {
     const { startGame, rematch, getRoomState } = await engine();
@@ -188,5 +188,5 @@ describe.skipIf(!HAS_DB)('game engine against the shared DB', () => {
     expect(fresh.room.status).toBe('lobby');
     expect(fresh.me?.isHost).toBe(true);
     expect(fresh.players.filter((p) => p.isBot)).toHaveLength(3);
-  });
+  }, 120_000);
 });

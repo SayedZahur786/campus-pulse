@@ -6,7 +6,6 @@ import { LAST_SEEN_THROTTLE_MS } from '@/lib/contracts/constants';
 import { MODES } from '@/lib/contracts/modes';
 import type { FinalResults, MeState, PublicRound, RoomState } from '@/lib/contracts/types';
 import * as repo from './repo';
-import { kindForPhase } from './modes';
 import { advance, questionText } from './transitions';
 
 /**
@@ -15,23 +14,20 @@ import { advance, questionText } from './transitions';
  * every phone is locked while the big screen keeps polling.
  */
 export async function getRoomState(code: string, userId: string | null): Promise<RoomState> {
-  let room = await repo.getRoomByCode(code);
-  if (!room) throw new AppError('ROOM_NOT_FOUND', 'Room not found');
+  let snap = await repo.getSnapshot(code);
+  if (!snap) throw new AppError('ROOM_NOT_FOUND', 'Room not found');
 
-  let round = room.status === 'lobby' ? null : await repo.getRoundByIdx(room.id, room.round_idx);
-  if (room.status === 'playing' && round && round.phase !== 'done' && round.phase_ends_at
-      && room.db_now.getTime() >= new Date(round.phase_ends_at).getTime()) {
-    const moved = await advance(round.id, round.phase).catch((e: Error) => {
+  const r0 = snap.round;
+  if (snap.room.status === 'playing' && r0 && r0.phase !== 'done' && r0.phase_ends_at
+      && snap.room.db_now.getTime() >= r0.phase_ends_at.getTime()) {
+    const moved = await advance(r0.id, r0.phase).catch((e: Error) => {
       console.error('[state] lazy advance failed', e.message);
       return false;
     });
-    if (moved) {
-      room = (await repo.getRoomByCode(code)) ?? room;
-      round = await repo.getRoundByIdx(room.id, room.round_idx);
-    }
+    if (moved) snap = (await repo.getSnapshot(code)) ?? snap;
   }
 
-  const players = await repo.getPlayers(room.id);
+  const { room, round, players, submittedIds } = snap;
   const mePlayer = userId ? players.find((p) => p.user_id === userId) : undefined;
   if (mePlayer) {
     await repo.touchLastSeen(room.id, mePlayer.user_id, LAST_SEEN_THROTTLE_MS).catch((e: Error) =>
@@ -39,10 +35,7 @@ export async function getRoomState(code: string, userId: string | null): Promise
   }
 
   let publicRound: PublicRound | null = null;
-  let submittedIds: string[] = [];
   if (round) {
-    const kind = kindForPhase(round.phase);
-    submittedIds = kind ? await repo.getSubmitterIds(round.id, kind) : [];
     const showBallot = round.phase === 'vote' || round.phase === 'reveal' || round.phase === 'done';
     const showResults = round.phase === 'reveal' || round.phase === 'done';
     publicRound = {
