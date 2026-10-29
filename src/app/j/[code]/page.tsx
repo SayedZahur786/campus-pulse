@@ -1,9 +1,7 @@
-// OWNER: S5
+// OWNER: S5 (join flow)
+import { JoinClient } from './JoinClient';
+
 export default async function Page({ params }: { params: Promise<{ code: string }> }) {
   const { code } = await params;
-  return (
-    <main className="grid min-h-dvh place-items-center safe-px text-center">
-      <p className="text-muted-foreground">join flow · {code}</p>
-    </main>
-  );
+  return <JoinClient code={code.toUpperCase()} />;
 }
