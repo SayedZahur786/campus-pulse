@@ -1,7 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { moderateBatch, quickModerate } from '@/lib/ai';
 
-
 // Force the offline path even if a real key is present in .env.local (setup.ts only defaults AI_MOCK when unset).
 process.env.AI_MOCK = 'true';
 
