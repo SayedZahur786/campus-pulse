@@ -1,0 +1,120 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@custom-variant dark (&:is(.dark *));
+
+/* Campus Pulse theme (LEAD, frozen after Phase 0). Dark-only party UI, designed at 360×640 first. */
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-inter);
+  --font-display: var(--font-space-grotesk);
+  --font-heading: var(--font-space-grotesk);
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --color-surface: var(--surface);
+  --color-pink: var(--pink);
+  --color-yellow: var(--yellow);
+  --color-mint: var(--mint);
+  --color-p1: var(--p1);
+  --color-p2: var(--p2);
+  --color-p3: var(--p3);
+  --color-p4: var(--p4);
+  --color-p5: var(--p5);
+  --color-p6: var(--p6);
+
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.2);
+  --radius-4xl: calc(var(--radius) * 2.6);
+}
+
+:root {
+  color-scheme: dark;
+  --radius: 1rem;
+
+  --bg: #0b0b12;
+  --surface: #16161f;
+  --pink: #ff3d7f;
+  --yellow: #ffd23f;
+  --mint: #3dffb5;
+  /* six player colours (index = join order % 6) */
+  --p1: #ff3d7f;
+  --p2: #ffd23f;
+  --p3: #3dffb5;
+  --p4: #5cc8ff;
+  --p5: #b98bff;
+  --p6: #ff9a3d;
+
+  --background: var(--bg);
+  --foreground: #f5f5fa;
+  --card: var(--surface);
+  --card-foreground: #f5f5fa;
+  --popover: var(--surface);
+  --popover-foreground: #f5f5fa;
+  --primary: var(--pink);
+  --primary-foreground: #0b0b12;
+  --secondary: #23232f;
+  --secondary-foreground: #f5f5fa;
+  --muted: #23232f;
+  --muted-foreground: #9a9ab0;
+  --accent: var(--yellow);
+  --accent-foreground: #0b0b12;
+  --destructive: #ff5c5c;
+  --border: rgb(255 255 255 / 0.1);
+  --input: rgb(255 255 255 / 0.15);
+  --ring: var(--pink);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  html {
+    @apply font-sans;
+    -webkit-tap-highlight-color: transparent;
+  }
+  body {
+    @apply bg-background text-foreground;
+    min-height: 100dvh;
+    overscroll-behavior: none;
+  }
+  h1, h2, h3, .font-display {
+    font-family: var(--font-space-grotesk), system-ui, sans-serif;
+  }
+  /* Tap targets ≥ 48px for primary actions */
+  button, [role='button'] {
+    touch-action: manipulation;
+  }
+}
+
+@utility safe-px {
+  padding-left: max(1rem, env(safe-area-inset-left));
+  padding-right: max(1rem, env(safe-area-inset-right));
+}
+@utility safe-pb {
+  padding-bottom: max(1rem, env(safe-area-inset-bottom));
+}
+@utility safe-pt {
+  padding-top: max(1rem, env(safe-area-inset-top));
+}
