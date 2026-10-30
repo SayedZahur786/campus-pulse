@@ -15,6 +15,9 @@ const PLAYERS = ['Host', 'Aarav', 'Diya', 'Kabir'] as const;
 const ROUNDS = 5;
 const UI_TIMEOUT = 15_000;
 
+// iPhone 13 viewport/touch on Chromium by default (no WebKit download needed); E2E_BROWSER=webkit for Safari.
+test.use({ browserName: process.env.E2E_BROWSER === 'webkit' ? 'webkit' : 'chromium' });
+
 test.skip(process.env.E2E !== '1', 'E2E disabled: set E2E=1 (needs the full app and the shared Supabase project)');
 
 interface Phone {
@@ -28,7 +31,8 @@ async function openPhone(browser: import('@playwright/test').Browser, i: number)
   const env = supabaseEnv();
   const sessionName = `e2e-${i}`;
   const { session } = await loadSession(sessionName, { env, log: console.warn });
-  const context = await browser.newContext({ ...devices['iPhone 13'], baseURL: BASE });
+  const { defaultBrowserType: _ignored, ...iphone } = devices['iPhone 13'];
+  const context = await browser.newContext({ ...iphone, baseURL: BASE });
   await context.addCookies(sessionCookies(env.url, session).map((c) => ({ ...c, url: BASE, sameSite: 'Lax' as const })));
   const page = await context.newPage();
   page.setDefaultTimeout(UI_TIMEOUT); // a missing element fails fast instead of hanging the 10 min test
