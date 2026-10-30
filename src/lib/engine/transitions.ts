@@ -12,7 +12,7 @@ import * as ai from '@/lib/ai';
 import * as chain from '@/lib/chain';
 import { AppError } from '@/lib/contracts/api';
 import {
-  ADVANCE_GRACE_MS, AI_HOSTLINE_TIMEOUT_MS, AI_TIMEOUT_MS, HOSTLINE_MAX, MIN_PLAYERS, TURING_AI_COUNT,
+  ADVANCE_GRACE_MS, AI_HOSTLINE_TIMEOUT_MS, AI_TIMEOUT_MS, HOSTLINE_MAX, LAST_SEEN_THROTTLE_MS, MIN_PLAYERS, TURING_AI_COUNT,
 } from '@/lib/contracts/constants';
 import { MODES } from '@/lib/contracts/modes';
 import type {
@@ -523,6 +523,9 @@ export async function submit(code: string, userId: string, body: SubmitBody): Pr
   await bumpAndBroadcast(room.id, room.code);
 
   try {
+    // A submission proves the player is here: refresh their heartbeat so they count as online.
+    await repo.touchLastSeen(room.id, userId, LAST_SEEN_THROTTLE_MS);
+    me.last_seen = room.db_now;
     if (await allRequiredSubmitted(db(), round, players, room.db_now)) await advance(round.id, round.phase);
   } catch (e) {
     // The submission is stored; the timer / next poll will advance the phase.

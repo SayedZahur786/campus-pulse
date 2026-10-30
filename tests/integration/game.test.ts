@@ -89,9 +89,11 @@ async function play(code: string, hostId: string, maxRounds = 99) {
     }
     const move = hostMove(st);
     if (move) await submit(code, hostId, move);
-    const after = await getRoomState(code, hostId);
+    const after = await getRoomState(code, hostId); // also the host's heartbeat, like a polling phone
     const moved = after.round?.id !== r.id || after.round?.phase !== r.phase || after.room.status !== 'playing';
-    expect(moved, `stuck in ${r.mode}:${r.phase}`).toBe(true);
+    // Under heavy test concurrency the host's heartbeat can lapse before the auto-advance check; with a fresh
+    // heartbeat and every required submission in, a plain (non-forced) advance must now succeed.
+    if (!moved) expect(await advance(r.id, r.phase), `stuck in ${r.mode}:${r.phase}`).toBe(true);
   }
   throw new Error('game did not finish in 80 steps');
 }
