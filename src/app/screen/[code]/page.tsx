@@ -1,9 +1,14 @@
-// OWNER: S3
+// OWNER: S3 (big screen)
+import { Suspense } from 'react';
+import { ScreenApp } from '@/components/screen/ScreenApp';
+
+export const metadata = { title: 'Big screen · Campus Pulse' };
+
 export default async function Page({ params }: { params: Promise<{ code: string }> }) {
   const { code } = await params;
   return (
-    <main className="grid min-h-dvh place-items-center safe-px text-center">
-      <p className="text-muted-foreground">big screen · {code}</p>
-    </main>
+    <Suspense fallback={null}>
+      <ScreenApp code={code.toUpperCase()} />
+    </Suspense>
   );
 }
