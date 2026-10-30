@@ -1,0 +1,9 @@
+.env*
+!.env.example
+.sessions/
+.playwright-mcp/
+test-results/
+playwright-report/
+contracts/
+.next/
+node_modules/
