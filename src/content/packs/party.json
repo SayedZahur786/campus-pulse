@@ -1,0 +1,966 @@
+[
+  {
+    "id": "party-hs-001",
+    "mode": "hot_seat",
+    "text": "{subject} gets a 30-second ad during an India vs Australia final. What do they sell?",
+    "spice": 0,
+    "pack": "party"
+  },
+  {
+    "id": "party-hs-002",
+    "mode": "hot_seat",
+    "text": "What's the title of {subject}'s Netflix documentary?",
+    "spice": 0,
+    "pack": "party"
+  },
+  {
+    "id": "party-hs-003",
+    "mode": "hot_seat",
+    "text": "{subject} plans the Goa trip. What goes wrong first?",
+    "spice": 1,
+    "pack": "party"
+  },
+  {
+    "id": "party-hs-004",
+    "mode": "hot_seat",
+    "text": "What has {subject} Googled way too many times?",
+    "spice": 1,
+    "pack": "party"
+  },
+  {
+    "id": "party-hs-005",
+    "mode": "hot_seat",
+    "text": "{subject}'s Swiggy order history, summed up in one line?",
+    "spice": 1,
+    "pack": "party"
+  },
+  {
+    "id": "party-hs-006",
+    "mode": "hot_seat",
+    "text": "{subject} opens a chai tapri. What's the special on the menu?",
+    "spice": 0,
+    "pack": "party"
+  },
+  {
+    "id": "party-hs-007",
+    "mode": "hot_seat",
+    "text": "What does {subject} say right before doing something stupid?",
+    "spice": 1,
+    "pack": "party"
+  },
+  {
+    "id": "party-hs-008",
+    "mode": "hot_seat",
+    "text": "{subject} is stuck at Silk Board for 4 hours. What do they achieve?",
+    "spice": 0,
+    "pack": "party"
+  },
+  {
+    "id": "party-hs-009",
+    "mode": "hot_seat",
+    "text": "What's {subject}'s most-used excuse for being late?",
+    "spice": 1,
+    "pack": "party"
+  },
+  {
+    "id": "party-hs-010",
+    "mode": "hot_seat",
+    "text": "{subject} becomes PM for a day. First announcement?",
+    "spice": 0,
+    "pack": "party"
+  },
+  {
+    "id": "party-hs-011",
+    "mode": "hot_seat",
+    "text": "What's {subject}'s secret talent nobody asked for?",
+    "spice": 0,
+    "pack": "party"
+  },
+  {
+    "id": "party-hs-012",
+    "mode": "hot_seat",
+    "text": "{subject}'s dating app bio, written brutally honestly?",
+    "spice": 2,
+    "pack": "party"
+  },
+  {
+    "id": "party-hs-013",
+    "mode": "hot_seat",
+    "text": "{subject} goes viral overnight. What for?",
+    "spice": 0,
+    "pack": "party"
+  },
+  {
+    "id": "party-hs-014",
+    "mode": "hot_seat",
+    "text": "{subject} wins a reality show. Which one, and how?",
+    "spice": 0,
+    "pack": "party"
+  },
+  {
+    "id": "party-hs-015",
+    "mode": "hot_seat",
+    "text": "What's in {subject}'s Notes app that should never be read aloud?",
+    "spice": 1,
+    "pack": "party"
+  },
+  {
+    "id": "party-hs-016",
+    "mode": "hot_seat",
+    "text": "{subject} handles the trip kitty. Where does the money vanish?",
+    "spice": 1,
+    "pack": "party"
+  },
+  {
+    "id": "party-hs-017",
+    "mode": "hot_seat",
+    "text": "{subject}'s go-to pickup line, word for word?",
+    "spice": 2,
+    "pack": "party"
+  },
+  {
+    "id": "party-hs-018",
+    "mode": "hot_seat",
+    "text": "{subject} gets one superpower, but it's useless. What is it?",
+    "spice": 0,
+    "pack": "party"
+  },
+  {
+    "id": "party-hs-019",
+    "mode": "hot_seat",
+    "text": "What would {subject} do with a free day and no phone?",
+    "spice": 0,
+    "pack": "party"
+  },
+  {
+    "id": "party-hs-020",
+    "mode": "hot_seat",
+    "text": "{subject} pitches on Shark Tank India. What do the sharks say?",
+    "spice": 1,
+    "pack": "party"
+  },
+  {
+    "id": "party-hs-021",
+    "mode": "hot_seat",
+    "text": "What's {subject}'s red flag that's secretly a green flag?",
+    "spice": 1,
+    "pack": "party"
+  },
+  {
+    "id": "party-hs-022",
+    "mode": "hot_seat",
+    "text": "{subject} texts their crush at 2am. What's the message?",
+    "spice": 2,
+    "pack": "party"
+  },
+  {
+    "id": "party-hs-023",
+    "mode": "hot_seat",
+    "text": "What's {subject}'s honest review of their own cooking?",
+    "spice": 1,
+    "pack": "party"
+  },
+  {
+    "id": "party-hs-024",
+    "mode": "hot_seat",
+    "text": "{subject} becomes a cricket commentator. Signature catchphrase?",
+    "spice": 0,
+    "pack": "party"
+  },
+  {
+    "id": "party-hs-025",
+    "mode": "hot_seat",
+    "text": "What does {subject}'s weekly screen time report say about them?",
+    "spice": 1,
+    "pack": "party"
+  },
+  {
+    "id": "party-hs-026",
+    "mode": "hot_seat",
+    "text": "{subject} gets a tattoo on a dare. What is it?",
+    "spice": 1,
+    "pack": "party"
+  },
+  {
+    "id": "party-hs-027",
+    "mode": "hot_seat",
+    "text": "What's {subject}'s plan B if tech jobs disappear tomorrow?",
+    "spice": 0,
+    "pack": "party"
+  },
+  {
+    "id": "party-hs-028",
+    "mode": "hot_seat",
+    "text": "{subject} at a sangeet: what's their signature dance move?",
+    "spice": 0,
+    "pack": "party"
+  },
+  {
+    "id": "party-he-001",
+    "mode": "herd",
+    "text": "Best Maggi topping?",
+    "spice": 0,
+    "pack": "party"
+  },
+  {
+    "id": "party-he-002",
+    "mode": "herd",
+    "text": "Most overused startup buzzword?",
+    "spice": 0,
+    "pack": "party"
+  },
+  {
+    "id": "party-he-003",
+    "mode": "herd",
+    "text": "Best song for a road trip?",
+    "spice": 0,
+    "pack": "party"
+  },
+  {
+    "id": "party-he-004",
+    "mode": "herd",
+    "text": "First thing you pack for a trip?",
+    "spice": 0,
+    "pack": "party"
+  },
+  {
+    "id": "party-he-005",
+    "mode": "herd",
+    "text": "Best Bollywood movie to rewatch?",
+    "spice": 0,
+    "pack": "party"
+  },
+  {
+    "id": "party-he-006",
+    "mode": "herd",
+    "text": "Best street food?",
+    "spice": 0,
+    "pack": "party"
+  },
+  {
+    "id": "party-he-007",
+    "mode": "herd",
+    "text": "Ideal hours of sleep?",
+    "spice": 0,
+    "pack": "party"
+  },
+  {
+    "id": "party-he-008",
+    "mode": "herd",
+    "text": "Most useless app on your phone?",
+    "spice": 1,
+    "pack": "party"
+  },
+  {
+    "id": "party-he-009",
+    "mode": "herd",
+    "text": "Best snack with chai?",
+    "spice": 0,
+    "pack": "party"
+  },
+  {
+    "id": "party-he-010",
+    "mode": "herd",
+    "text": "Go-to karaoke song?",
+    "spice": 0,
+    "pack": "party"
+  },
+  {
+    "id": "party-he-011",
+    "mode": "herd",
+    "text": "Best beach in Goa?",
+    "spice": 0,
+    "pack": "party"
+  },
+  {
+    "id": "party-he-012",
+    "mode": "herd",
+    "text": "Most common lie on a resume?",
+    "spice": 1,
+    "pack": "party"
+  },
+  {
+    "id": "party-he-013",
+    "mode": "herd",
+    "text": "Best berth on a sleeper train?",
+    "spice": 0,
+    "pack": "party"
+  },
+  {
+    "id": "party-he-014",
+    "mode": "herd",
+    "text": "Best pizza topping?",
+    "spice": 0,
+    "pack": "party"
+  },
+  {
+    "id": "party-he-015",
+    "mode": "herd",
+    "text": "Most dreaded group chat message?",
+    "spice": 1,
+    "pack": "party"
+  },
+  {
+    "id": "party-he-016",
+    "mode": "herd",
+    "text": "Best day of the week?",
+    "spice": 0,
+    "pack": "party"
+  },
+  {
+    "id": "party-he-017",
+    "mode": "herd",
+    "text": "Best mango variety?",
+    "spice": 0,
+    "pack": "party"
+  },
+  {
+    "id": "party-he-018",
+    "mode": "herd",
+    "text": "Most overrated food trend?",
+    "spice": 1,
+    "pack": "party"
+  },
+  {
+    "id": "party-he-019",
+    "mode": "herd",
+    "text": "Default emoji for laughing?",
+    "spice": 0,
+    "pack": "party"
+  },
+  {
+    "id": "party-he-020",
+    "mode": "herd",
+    "text": "Best movie snack?",
+    "spice": 0,
+    "pack": "party"
+  },
+  {
+    "id": "party-he-021",
+    "mode": "herd",
+    "text": "Top hangover cure?",
+    "spice": 1,
+    "pack": "party"
+  },
+  {
+    "id": "party-he-022",
+    "mode": "herd",
+    "text": "Superpower everyone secretly wants?",
+    "spice": 0,
+    "pack": "party"
+  },
+  {
+    "id": "party-he-023",
+    "mode": "herd",
+    "text": "Best weekend getaway from Bangalore?",
+    "spice": 0,
+    "pack": "party"
+  },
+  {
+    "id": "party-he-024",
+    "mode": "herd",
+    "text": "Most annoying sound at 7am?",
+    "spice": 1,
+    "pack": "party"
+  },
+  {
+    "id": "party-he-025",
+    "mode": "herd",
+    "text": "First app you open in the morning?",
+    "spice": 0,
+    "pack": "party"
+  },
+  {
+    "id": "party-he-026",
+    "mode": "herd",
+    "text": "Most iconic Bollywood villain?",
+    "spice": 0,
+    "pack": "party"
+  },
+  {
+    "id": "party-ml-001",
+    "mode": "most_likely",
+    "text": "Most likely to start a startup from a PG room?",
+    "spice": 0,
+    "pack": "party"
+  },
+  {
+    "id": "party-ml-002",
+    "mode": "most_likely",
+    "text": "Most likely to leave the group chat dramatically?",
+    "spice": 1,
+    "pack": "party"
+  },
+  {
+    "id": "party-ml-003",
+    "mode": "most_likely",
+    "text": "Most likely to fall asleep at their own party?",
+    "spice": 1,
+    "pack": "party"
+  },
+  {
+    "id": "party-ml-004",
+    "mode": "most_likely",
+    "text": "Most likely to get lost with Google Maps open?",
+    "spice": 1,
+    "pack": "party"
+  },
+  {
+    "id": "party-ml-005",
+    "mode": "most_likely",
+    "text": "Most likely to argue with an auto driver and win?",
+    "spice": 0,
+    "pack": "party"
+  },
+  {
+    "id": "party-ml-006",
+    "mode": "most_likely",
+    "text": "Most likely to order Swiggy while already at a restaurant?",
+    "spice": 1,
+    "pack": "party"
+  },
+  {
+    "id": "party-ml-007",
+    "mode": "most_likely",
+    "text": "Most likely to say '5 minutes' and show up in an hour?",
+    "spice": 1,
+    "pack": "party"
+  },
+  {
+    "id": "party-ml-008",
+    "mode": "most_likely",
+    "text": "Most likely to become a viral meme?",
+    "spice": 0,
+    "pack": "party"
+  },
+  {
+    "id": "party-ml-009",
+    "mode": "most_likely",
+    "text": "Most likely to have 47 unheard voice notes?",
+    "spice": 1,
+    "pack": "party"
+  },
+  {
+    "id": "party-ml-010",
+    "mode": "most_likely",
+    "text": "Most likely to quit their job to become a full-time trekker?",
+    "spice": 0,
+    "pack": "party"
+  },
+  {
+    "id": "party-ml-011",
+    "mode": "most_likely",
+    "text": "Most likely to secretly check an ex's Spotify playlists?",
+    "spice": 2,
+    "pack": "party"
+  },
+  {
+    "id": "party-ml-012",
+    "mode": "most_likely",
+    "text": "Most likely to flirt with the waiter for free dessert?",
+    "spice": 2,
+    "pack": "party"
+  },
+  {
+    "id": "party-ml-013",
+    "mode": "most_likely",
+    "text": "Most likely to send a risky text and blame autocorrect?",
+    "spice": 2,
+    "pack": "party"
+  },
+  {
+    "id": "party-ml-014",
+    "mode": "most_likely",
+    "text": "Most likely to have a secret second Instagram?",
+    "spice": 2,
+    "pack": "party"
+  },
+  {
+    "id": "party-ml-015",
+    "mode": "most_likely",
+    "text": "Most likely to dance on the table at a wedding?",
+    "spice": 1,
+    "pack": "party"
+  },
+  {
+    "id": "party-ml-016",
+    "mode": "most_likely",
+    "text": "Most likely to slide into a celebrity's DMs?",
+    "spice": 2,
+    "pack": "party"
+  },
+  {
+    "id": "party-ml-017",
+    "mode": "most_likely",
+    "text": "Most likely to fall for someone on a Goa trip?",
+    "spice": 2,
+    "pack": "party"
+  },
+  {
+    "id": "party-ml-018",
+    "mode": "most_likely",
+    "text": "Most likely to cancel plans for a cricket match?",
+    "spice": 0,
+    "pack": "party"
+  },
+  {
+    "id": "party-ml-019",
+    "mode": "most_likely",
+    "text": "Most likely to raise funding with just a pitch deck?",
+    "spice": 0,
+    "pack": "party"
+  },
+  {
+    "id": "party-ml-020",
+    "mode": "most_likely",
+    "text": "Most likely to bargain inside a mall?",
+    "spice": 1,
+    "pack": "party"
+  },
+  {
+    "id": "party-ml-021",
+    "mode": "most_likely",
+    "text": "Most likely to become a motivational speaker?",
+    "spice": 0,
+    "pack": "party"
+  },
+  {
+    "id": "party-ml-022",
+    "mode": "most_likely",
+    "text": "Most likely to accidentally reply-all at work?",
+    "spice": 1,
+    "pack": "party"
+  },
+  {
+    "id": "party-ml-023",
+    "mode": "most_likely",
+    "text": "Most likely to still be awake when the sun rises on a trip?",
+    "spice": 0,
+    "pack": "party"
+  },
+  {
+    "id": "party-ml-024",
+    "mode": "most_likely",
+    "text": "Most likely to adopt five dogs?",
+    "spice": 0,
+    "pack": "party"
+  },
+  {
+    "id": "party-ml-025",
+    "mode": "most_likely",
+    "text": "Most likely to survive a zombie apocalypse?",
+    "spice": 0,
+    "pack": "party"
+  },
+  {
+    "id": "party-ml-026",
+    "mode": "most_likely",
+    "text": "Most likely to go Insta-famous for their chai?",
+    "spice": 0,
+    "pack": "party"
+  },
+  {
+    "id": "party-ml-027",
+    "mode": "most_likely",
+    "text": "Most likely to lose their phone on the first night of a trip?",
+    "spice": 1,
+    "pack": "party"
+  },
+  {
+    "id": "party-ml-028",
+    "mode": "most_likely",
+    "text": "Most likely to get married first?",
+    "spice": 0,
+    "pack": "party"
+  },
+  {
+    "id": "party-mr-001",
+    "mode": "mind_reader",
+    "text": "Have you ever faked a network issue to end a call?",
+    "spice": 1,
+    "pack": "party"
+  },
+  {
+    "id": "party-mr-002",
+    "mode": "mind_reader",
+    "text": "Would you take a 50% pay cut for a 4-day work week?",
+    "spice": 0,
+    "pack": "party"
+  },
+  {
+    "id": "party-mr-003",
+    "mode": "mind_reader",
+    "text": "Have you ever eaten Maggi straight from the pan?",
+    "spice": 0,
+    "pack": "party"
+  },
+  {
+    "id": "party-mr-004",
+    "mode": "mind_reader",
+    "text": "Have you ever checked someone's LinkedIn before a first date?",
+    "spice": 1,
+    "pack": "party"
+  },
+  {
+    "id": "party-mr-005",
+    "mode": "mind_reader",
+    "text": "Would you move to the hills and work remotely forever?",
+    "spice": 0,
+    "pack": "party"
+  },
+  {
+    "id": "party-mr-006",
+    "mode": "mind_reader",
+    "text": "Have you ever re-gifted a gift?",
+    "spice": 0,
+    "pack": "party"
+  },
+  {
+    "id": "party-mr-007",
+    "mode": "mind_reader",
+    "text": "Do you think Bangalore traffic will ever get better?",
+    "spice": 0,
+    "pack": "party"
+  },
+  {
+    "id": "party-mr-008",
+    "mode": "mind_reader",
+    "text": "Have you ever cried at a movie in a theatre?",
+    "spice": 0,
+    "pack": "party"
+  },
+  {
+    "id": "party-mr-009",
+    "mode": "mind_reader",
+    "text": "Would you date someone who hates chai?",
+    "spice": 1,
+    "pack": "party"
+  },
+  {
+    "id": "party-mr-010",
+    "mode": "mind_reader",
+    "text": "Have you ever sent a text to the wrong person?",
+    "spice": 1,
+    "pack": "party"
+  },
+  {
+    "id": "party-mr-011",
+    "mode": "mind_reader",
+    "text": "Would you go on a solo trip abroad?",
+    "spice": 0,
+    "pack": "party"
+  },
+  {
+    "id": "party-mr-012",
+    "mode": "mind_reader",
+    "text": "Have you ever ghosted someone?",
+    "spice": 1,
+    "pack": "party"
+  },
+  {
+    "id": "party-mr-013",
+    "mode": "mind_reader",
+    "text": "Have you ever had a crush on someone in this room?",
+    "spice": 2,
+    "pack": "party"
+  },
+  {
+    "id": "party-mr-014",
+    "mode": "mind_reader",
+    "text": "Would you hand your unlocked phone to this group for 10 minutes?",
+    "spice": 2,
+    "pack": "party"
+  },
+  {
+    "id": "party-mr-015",
+    "mode": "mind_reader",
+    "text": "Do you still check your ex's profile sometimes?",
+    "spice": 2,
+    "pack": "party"
+  },
+  {
+    "id": "party-mr-016",
+    "mode": "mind_reader",
+    "text": "Have you ever pretended to know a song at a party?",
+    "spice": 1,
+    "pack": "party"
+  },
+  {
+    "id": "party-mr-017",
+    "mode": "mind_reader",
+    "text": "Would you quit your job tomorrow to start a startup?",
+    "spice": 0,
+    "pack": "party"
+  },
+  {
+    "id": "party-mr-018",
+    "mode": "mind_reader",
+    "text": "Do you believe in astrology, even a little?",
+    "spice": 0,
+    "pack": "party"
+  },
+  {
+    "id": "party-pb-001",
+    "mode": "pitch_battle",
+    "text": "Tinder, but for finding ___",
+    "spice": 1,
+    "pack": "party"
+  },
+  {
+    "id": "party-pb-002",
+    "mode": "pitch_battle",
+    "text": "A subscription box for ___",
+    "spice": 0,
+    "pack": "party"
+  },
+  {
+    "id": "party-pb-003",
+    "mode": "pitch_battle",
+    "text": "An app that rates your ___ out of 10",
+    "spice": 1,
+    "pack": "party"
+  },
+  {
+    "id": "party-pb-004",
+    "mode": "pitch_battle",
+    "text": "A chai tapri that accepts ___ as payment",
+    "spice": 0,
+    "pack": "party"
+  },
+  {
+    "id": "party-pb-005",
+    "mode": "pitch_battle",
+    "text": "LinkedIn, but for ___",
+    "spice": 0,
+    "pack": "party"
+  },
+  {
+    "id": "party-pb-006",
+    "mode": "pitch_battle",
+    "text": "A smart wearable that warns you before ___",
+    "spice": 0,
+    "pack": "party"
+  },
+  {
+    "id": "party-pb-007",
+    "mode": "pitch_battle",
+    "text": "10-minute delivery, but for ___",
+    "spice": 0,
+    "pack": "party"
+  },
+  {
+    "id": "party-pb-008",
+    "mode": "pitch_battle",
+    "text": "A Bangalore startup that solves ___ with AI",
+    "spice": 0,
+    "pack": "party"
+  },
+  {
+    "id": "party-pb-009",
+    "mode": "pitch_battle",
+    "text": "Airbnb for ___",
+    "spice": 0,
+    "pack": "party"
+  },
+  {
+    "id": "party-pb-010",
+    "mode": "pitch_battle",
+    "text": "A Chrome extension that blocks ___",
+    "spice": 0,
+    "pack": "party"
+  },
+  {
+    "id": "party-pb-011",
+    "mode": "pitch_battle",
+    "text": "A dating app that matches people by their ___",
+    "spice": 1,
+    "pack": "party"
+  },
+  {
+    "id": "party-pb-012",
+    "mode": "pitch_battle",
+    "text": "A SaaS tool for managing your ___",
+    "spice": 0,
+    "pack": "party"
+  },
+  {
+    "id": "party-pb-013",
+    "mode": "pitch_battle",
+    "text": "A drone that delivers ___ to people stuck at Silk Board",
+    "spice": 0,
+    "pack": "party"
+  },
+  {
+    "id": "party-pb-014",
+    "mode": "pitch_battle",
+    "text": "A WhatsApp bot that handles your ___ for you",
+    "spice": 0,
+    "pack": "party"
+  },
+  {
+    "id": "party-tu-001",
+    "mode": "turing",
+    "text": "Describe your ideal Sunday in 5 words",
+    "spice": 0,
+    "pack": "party"
+  },
+  {
+    "id": "party-tu-002",
+    "mode": "turing",
+    "text": "What's the worst advice you've ever followed?",
+    "spice": 1,
+    "pack": "party"
+  },
+  {
+    "id": "party-tu-003",
+    "mode": "turing",
+    "text": "Describe your last trip in one sentence",
+    "spice": 0,
+    "pack": "party"
+  },
+  {
+    "id": "party-tu-004",
+    "mode": "turing",
+    "text": "Invent a new Maggi flavour",
+    "spice": 0,
+    "pack": "party"
+  },
+  {
+    "id": "party-tu-005",
+    "mode": "turing",
+    "text": "What would you name a pet rock?",
+    "spice": 0,
+    "pack": "party"
+  },
+  {
+    "id": "party-tu-006",
+    "mode": "turing",
+    "text": "Your hottest food take, in one line?",
+    "spice": 1,
+    "pack": "party"
+  },
+  {
+    "id": "party-tu-007",
+    "mode": "turing",
+    "text": "Write a one-line fortune cookie message",
+    "spice": 0,
+    "pack": "party"
+  },
+  {
+    "id": "party-tu-008",
+    "mode": "turing",
+    "text": "Explain your job to a 5-year-old",
+    "spice": 0,
+    "pack": "party"
+  },
+  {
+    "id": "party-tu-009",
+    "mode": "turing",
+    "text": "What's a weird habit you have?",
+    "spice": 1,
+    "pack": "party"
+  },
+  {
+    "id": "party-tu-010",
+    "mode": "turing",
+    "text": "Write a tweet from your future self in 2040",
+    "spice": 0,
+    "pack": "party"
+  },
+  {
+    "id": "party-bl-001",
+    "mode": "bluff",
+    "text": "Maggi noodles are named after what?",
+    "spice": 0,
+    "pack": "party",
+    "truth": "Founder Julius Maggi"
+  },
+  {
+    "id": "party-bl-002",
+    "mode": "bluff",
+    "text": "Chess is believed to come from which ancient Indian game?",
+    "spice": 0,
+    "pack": "party",
+    "truth": "Chaturanga"
+  },
+  {
+    "id": "party-bl-003",
+    "mode": "bluff",
+    "text": "How many hearts does an octopus have?",
+    "spice": 0,
+    "pack": "party",
+    "truth": "Three"
+  },
+  {
+    "id": "party-bl-004",
+    "mode": "bluff",
+    "text": "Botanically, what kind of fruit is a banana?",
+    "spice": 0,
+    "pack": "party",
+    "truth": "A berry"
+  },
+  {
+    "id": "party-bl-005",
+    "mode": "bluff",
+    "text": "Which letter appears in no US state name?",
+    "spice": 0,
+    "pack": "party",
+    "truth": "Q"
+  },
+  {
+    "id": "party-bl-006",
+    "mode": "bluff",
+    "text": "Which planet has a day longer than its year?",
+    "spice": 0,
+    "pack": "party",
+    "truth": "Venus"
+  },
+  {
+    "id": "party-bl-007",
+    "mode": "bluff",
+    "text": "What colour is a polar bear's skin?",
+    "spice": 0,
+    "pack": "party",
+    "truth": "Black"
+  },
+  {
+    "id": "party-bl-008",
+    "mode": "bluff",
+    "text": "'Shampoo' comes from the Hindi 'champo'. What did it mean?",
+    "spice": 0,
+    "pack": "party",
+    "truth": "To press or massage"
+  },
+  {
+    "id": "party-bl-009",
+    "mode": "bluff",
+    "text": "In which year did India win its first Cricket World Cup?",
+    "spice": 0,
+    "pack": "party",
+    "truth": "1983"
+  },
+  {
+    "id": "party-bl-010",
+    "mode": "bluff",
+    "text": "What shape is wombat poop?",
+    "spice": 0,
+    "pack": "party",
+    "truth": "Cube"
+  },
+  {
+    "id": "party-bl-011",
+    "mode": "bluff",
+    "text": "Which spice is the dried stigma of a crocus flower?",
+    "spice": 0,
+    "pack": "party",
+    "truth": "Saffron"
+  },
+  {
+    "id": "party-bl-012",
+    "mode": "bluff",
+    "text": "What is the national heritage animal of India?",
+    "spice": 0,
+    "pack": "party",
+    "truth": "Elephant"
+  }
+]
