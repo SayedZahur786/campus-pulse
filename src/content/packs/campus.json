@@ -1,0 +1,576 @@
+[
+  {
+    "id": "campus-hs-001",
+    "mode": "hot_seat",
+    "text": "{subject} gets to cancel one subject forever. Which one and why?",
+    "spice": 0,
+    "pack": "campus"
+  },
+  {
+    "id": "campus-hs-002",
+    "mode": "hot_seat",
+    "text": "What's {subject} actually writing in the exam when they don't know the answer?",
+    "spice": 0,
+    "pack": "campus"
+  },
+  {
+    "id": "campus-hs-003",
+    "mode": "hot_seat",
+    "text": "{subject} gives the farewell speech. First line?",
+    "spice": 0,
+    "pack": "campus"
+  },
+  {
+    "id": "campus-hs-004",
+    "mode": "hot_seat",
+    "text": "What's {subject}'s excuse when caught giving proxy attendance?",
+    "spice": 0,
+    "pack": "campus"
+  },
+  {
+    "id": "campus-hs-005",
+    "mode": "hot_seat",
+    "text": "{subject} runs the college canteen. What's on the menu?",
+    "spice": 0,
+    "pack": "campus"
+  },
+  {
+    "id": "campus-hs-006",
+    "mode": "hot_seat",
+    "text": "What does {subject} say in a viva when their mind goes blank?",
+    "spice": 0,
+    "pack": "campus"
+  },
+  {
+    "id": "campus-hs-007",
+    "mode": "hot_seat",
+    "text": "{subject} organises the college fest. What's the headline event?",
+    "spice": 0,
+    "pack": "campus"
+  },
+  {
+    "id": "campus-hs-008",
+    "mode": "hot_seat",
+    "text": "{subject}'s answer to 'Where do you see yourself in 5 years?'",
+    "spice": 0,
+    "pack": "campus"
+  },
+  {
+    "id": "campus-hs-009",
+    "mode": "hot_seat",
+    "text": "{subject} becomes class rep. First message on the group?",
+    "spice": 0,
+    "pack": "campus"
+  },
+  {
+    "id": "campus-hs-010",
+    "mode": "hot_seat",
+    "text": "What's {subject} really doing in the library?",
+    "spice": 0,
+    "pack": "campus"
+  },
+  {
+    "id": "campus-hs-011",
+    "mode": "hot_seat",
+    "text": "{subject} redesigns the mess menu. Signature dish?",
+    "spice": 0,
+    "pack": "campus"
+  },
+  {
+    "id": "campus-hs-012",
+    "mode": "hot_seat",
+    "text": "What's {subject}'s secret night-before-exam strategy?",
+    "spice": 0,
+    "pack": "campus"
+  },
+  {
+    "id": "campus-hs-013",
+    "mode": "hot_seat",
+    "text": "{subject} becomes a professor. What do they teach?",
+    "spice": 0,
+    "pack": "campus"
+  },
+  {
+    "id": "campus-hs-014",
+    "mode": "hot_seat",
+    "text": "What's the last thing {subject} borrowed in hostel and never returned?",
+    "spice": 0,
+    "pack": "campus"
+  },
+  {
+    "id": "campus-hs-015",
+    "mode": "hot_seat",
+    "text": "{subject} writes the college anthem. First line?",
+    "spice": 0,
+    "pack": "campus"
+  },
+  {
+    "id": "campus-hs-016",
+    "mode": "hot_seat",
+    "text": "The prof announces a surprise test. What's {subject}'s move?",
+    "spice": 0,
+    "pack": "campus"
+  },
+  {
+    "id": "campus-hs-017",
+    "mode": "hot_seat",
+    "text": "{subject} sits on the first bench for once. What happened?",
+    "spice": 0,
+    "pack": "campus"
+  },
+  {
+    "id": "campus-hs-018",
+    "mode": "hot_seat",
+    "text": "What would {subject}'s yearbook quote be?",
+    "spice": 0,
+    "pack": "campus"
+  },
+  {
+    "id": "campus-he-001",
+    "mode": "herd",
+    "text": "Best canteen snack?",
+    "spice": 0,
+    "pack": "campus"
+  },
+  {
+    "id": "campus-he-002",
+    "mode": "herd",
+    "text": "Most feared first-year subject?",
+    "spice": 0,
+    "pack": "campus"
+  },
+  {
+    "id": "campus-he-003",
+    "mode": "herd",
+    "text": "Most common thing a prof says?",
+    "spice": 0,
+    "pack": "campus"
+  },
+  {
+    "id": "campus-he-004",
+    "mode": "herd",
+    "text": "Best spot on campus for a nap?",
+    "spice": 0,
+    "pack": "campus"
+  },
+  {
+    "id": "campus-he-005",
+    "mode": "herd",
+    "text": "Most popular fest event?",
+    "spice": 0,
+    "pack": "campus"
+  },
+  {
+    "id": "campus-he-006",
+    "mode": "herd",
+    "text": "Worst mess dish?",
+    "spice": 0,
+    "pack": "campus"
+  },
+  {
+    "id": "campus-he-007",
+    "mode": "herd",
+    "text": "Best night-before-exam snack?",
+    "spice": 0,
+    "pack": "campus"
+  },
+  {
+    "id": "campus-he-008",
+    "mode": "herd",
+    "text": "Ideal attendance percentage?",
+    "spice": 0,
+    "pack": "campus"
+  },
+  {
+    "id": "campus-he-009",
+    "mode": "herd",
+    "text": "Most 'borrowed' item in a hostel?",
+    "spice": 0,
+    "pack": "campus"
+  },
+  {
+    "id": "campus-he-010",
+    "mode": "herd",
+    "text": "Best bench to sit on in class?",
+    "spice": 0,
+    "pack": "campus"
+  },
+  {
+    "id": "campus-he-011",
+    "mode": "herd",
+    "text": "Most likely campus Wi-Fi password?",
+    "spice": 0,
+    "pack": "campus"
+  },
+  {
+    "id": "campus-he-012",
+    "mode": "herd",
+    "text": "Best pen for writing exams?",
+    "spice": 0,
+    "pack": "campus"
+  },
+  {
+    "id": "campus-he-013",
+    "mode": "herd",
+    "text": "Worst day for an 8am class?",
+    "spice": 0,
+    "pack": "campus"
+  },
+  {
+    "id": "campus-he-014",
+    "mode": "herd",
+    "text": "First thing you do after the last exam?",
+    "spice": 0,
+    "pack": "campus"
+  },
+  {
+    "id": "campus-he-015",
+    "mode": "herd",
+    "text": "Most-used app during lectures?",
+    "spice": 0,
+    "pack": "campus"
+  },
+  {
+    "id": "campus-he-016",
+    "mode": "herd",
+    "text": "Best drink at the canteen?",
+    "spice": 0,
+    "pack": "campus"
+  },
+  {
+    "id": "campus-he-017",
+    "mode": "herd",
+    "text": "Most common placement interview question?",
+    "spice": 0,
+    "pack": "campus"
+  },
+  {
+    "id": "campus-he-018",
+    "mode": "herd",
+    "text": "Must-have item in a hostel room?",
+    "spice": 0,
+    "pack": "campus"
+  },
+  {
+    "id": "campus-he-019",
+    "mode": "herd",
+    "text": "Most iconic college movie?",
+    "spice": 0,
+    "pack": "campus"
+  },
+  {
+    "id": "campus-he-020",
+    "mode": "herd",
+    "text": "Worst role in a group project?",
+    "spice": 0,
+    "pack": "campus"
+  },
+  {
+    "id": "campus-he-021",
+    "mode": "herd",
+    "text": "Best time to start studying for finals?",
+    "spice": 0,
+    "pack": "campus"
+  },
+  {
+    "id": "campus-he-022",
+    "mode": "herd",
+    "text": "Sound you hear most in a hostel corridor?",
+    "spice": 0,
+    "pack": "campus"
+  },
+  {
+    "id": "campus-ml-001",
+    "mode": "most_likely",
+    "text": "Most likely to top the exam after saying they didn't study?",
+    "spice": 0,
+    "pack": "campus"
+  },
+  {
+    "id": "campus-ml-002",
+    "mode": "most_likely",
+    "text": "Most likely to become the prof's favourite?",
+    "spice": 0,
+    "pack": "campus"
+  },
+  {
+    "id": "campus-ml-003",
+    "mode": "most_likely",
+    "text": "Most likely to sleep through the final exam?",
+    "spice": 0,
+    "pack": "campus"
+  },
+  {
+    "id": "campus-ml-004",
+    "mode": "most_likely",
+    "text": "Most likely to have exactly 75% attendance?",
+    "spice": 0,
+    "pack": "campus"
+  },
+  {
+    "id": "campus-ml-005",
+    "mode": "most_likely",
+    "text": "Most likely to win the fest dance battle?",
+    "spice": 0,
+    "pack": "campus"
+  },
+  {
+    "id": "campus-ml-006",
+    "mode": "most_likely",
+    "text": "Most likely to start a club nobody joins?",
+    "spice": 0,
+    "pack": "campus"
+  },
+  {
+    "id": "campus-ml-007",
+    "mode": "most_likely",
+    "text": "Most likely to get placed on day one?",
+    "spice": 0,
+    "pack": "campus"
+  },
+  {
+    "id": "campus-ml-008",
+    "mode": "most_likely",
+    "text": "Most likely to know the mess menu by heart?",
+    "spice": 0,
+    "pack": "campus"
+  },
+  {
+    "id": "campus-ml-009",
+    "mode": "most_likely",
+    "text": "Most likely to ask the prof a question 1 minute before the bell?",
+    "spice": 0,
+    "pack": "campus"
+  },
+  {
+    "id": "campus-ml-010",
+    "mode": "most_likely",
+    "text": "Most likely to remind the prof about the assignment?",
+    "spice": 0,
+    "pack": "campus"
+  },
+  {
+    "id": "campus-ml-011",
+    "mode": "most_likely",
+    "text": "Most likely to come back as a guest lecturer?",
+    "spice": 0,
+    "pack": "campus"
+  },
+  {
+    "id": "campus-ml-012",
+    "mode": "most_likely",
+    "text": "Most likely to lose their ID card every semester?",
+    "spice": 0,
+    "pack": "campus"
+  },
+  {
+    "id": "campus-ml-013",
+    "mode": "most_likely",
+    "text": "Most likely to run for student council president?",
+    "spice": 0,
+    "pack": "campus"
+  },
+  {
+    "id": "campus-ml-014",
+    "mode": "most_likely",
+    "text": "Most likely to bunk class for a canteen samosa?",
+    "spice": 0,
+    "pack": "campus"
+  },
+  {
+    "id": "campus-ml-015",
+    "mode": "most_likely",
+    "text": "Most likely to finish the whole syllabus the night before?",
+    "spice": 0,
+    "pack": "campus"
+  },
+  {
+    "id": "campus-ml-016",
+    "mode": "most_likely",
+    "text": "Most likely to turn a group project into a solo project?",
+    "spice": 0,
+    "pack": "campus"
+  },
+  {
+    "id": "campus-ml-017",
+    "mode": "most_likely",
+    "text": "Most likely to become a hostel legend?",
+    "spice": 0,
+    "pack": "campus"
+  },
+  {
+    "id": "campus-ml-018",
+    "mode": "most_likely",
+    "text": "Most likely to be best friends with the security guard?",
+    "spice": 0,
+    "pack": "campus"
+  },
+  {
+    "id": "campus-mr-001",
+    "mode": "mind_reader",
+    "text": "Have you ever slept in a lecture with your eyes open?",
+    "spice": 0,
+    "pack": "campus"
+  },
+  {
+    "id": "campus-mr-002",
+    "mode": "mind_reader",
+    "text": "Have you ever given proxy attendance for a friend?",
+    "spice": 0,
+    "pack": "campus"
+  },
+  {
+    "id": "campus-mr-003",
+    "mode": "mind_reader",
+    "text": "Would you redo first year if you could?",
+    "spice": 0,
+    "pack": "campus"
+  },
+  {
+    "id": "campus-mr-004",
+    "mode": "mind_reader",
+    "text": "Have you ever studied an entire subject in one night?",
+    "spice": 0,
+    "pack": "campus"
+  },
+  {
+    "id": "campus-mr-005",
+    "mode": "mind_reader",
+    "text": "Have you ever performed on stage at a college fest?",
+    "spice": 0,
+    "pack": "campus"
+  },
+  {
+    "id": "campus-mr-006",
+    "mode": "mind_reader",
+    "text": "Have you ever eaten a mess dish you couldn't identify?",
+    "spice": 0,
+    "pack": "campus"
+  },
+  {
+    "id": "campus-mr-007",
+    "mode": "mind_reader",
+    "text": "Do you still remember your first-year roll number?",
+    "spice": 0,
+    "pack": "campus"
+  },
+  {
+    "id": "campus-mr-008",
+    "mode": "mind_reader",
+    "text": "Would you pick the same branch again?",
+    "spice": 0,
+    "pack": "campus"
+  },
+  {
+    "id": "campus-mr-009",
+    "mode": "mind_reader",
+    "text": "Have you ever copied an assignment from a friend?",
+    "spice": 0,
+    "pack": "campus"
+  },
+  {
+    "id": "campus-mr-010",
+    "mode": "mind_reader",
+    "text": "Do you think attendance should be optional?",
+    "spice": 0,
+    "pack": "campus"
+  },
+  {
+    "id": "campus-mr-011",
+    "mode": "mind_reader",
+    "text": "Have you ever skipped a placement talk for a nap?",
+    "spice": 0,
+    "pack": "campus"
+  },
+  {
+    "id": "campus-mr-012",
+    "mode": "mind_reader",
+    "text": "Have you ever got lost on your own campus?",
+    "spice": 0,
+    "pack": "campus"
+  },
+  {
+    "id": "campus-mr-013",
+    "mode": "mind_reader",
+    "text": "Would you live in the hostel again if you could?",
+    "spice": 0,
+    "pack": "campus"
+  },
+  {
+    "id": "campus-mr-014",
+    "mode": "mind_reader",
+    "text": "Have you ever pulled an all-nighter before a viva?",
+    "spice": 0,
+    "pack": "campus"
+  },
+  {
+    "id": "campus-mr-015",
+    "mode": "mind_reader",
+    "text": "Have you ever walked into the wrong exam hall?",
+    "spice": 0,
+    "pack": "campus"
+  },
+  {
+    "id": "campus-mr-016",
+    "mode": "mind_reader",
+    "text": "Do you think college prepared you for your job?",
+    "spice": 0,
+    "pack": "campus"
+  },
+  {
+    "id": "campus-pb-001",
+    "mode": "pitch_battle",
+    "text": "An app that marks your attendance while you ___",
+    "spice": 0,
+    "pack": "campus"
+  },
+  {
+    "id": "campus-pb-002",
+    "mode": "pitch_battle",
+    "text": "A canteen service that delivers ___ straight to your bench",
+    "spice": 0,
+    "pack": "campus"
+  },
+  {
+    "id": "campus-pb-003",
+    "mode": "pitch_battle",
+    "text": "A placement-prep bootcamp for ___",
+    "spice": 0,
+    "pack": "campus"
+  },
+  {
+    "id": "campus-pb-004",
+    "mode": "pitch_battle",
+    "text": "A library that lends ___ instead of books",
+    "spice": 0,
+    "pack": "campus"
+  },
+  {
+    "id": "campus-pb-005",
+    "mode": "pitch_battle",
+    "text": "An AI that writes your ___ the night before submission",
+    "spice": 0,
+    "pack": "campus"
+  },
+  {
+    "id": "campus-pb-006",
+    "mode": "pitch_battle",
+    "text": "A hostel gadget that ___",
+    "spice": 0,
+    "pack": "campus"
+  },
+  {
+    "id": "campus-pb-007",
+    "mode": "pitch_battle",
+    "text": "A college fest event where teams ___",
+    "spice": 0,
+    "pack": "campus"
+  },
+  {
+    "id": "campus-pb-008",
+    "mode": "pitch_battle",
+    "text": "A study app that punishes you by ___",
+    "spice": 0,
+    "pack": "campus"
+  }
+]
