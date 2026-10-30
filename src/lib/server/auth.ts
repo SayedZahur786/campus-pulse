@@ -8,6 +8,20 @@ import { AppError } from '@/lib/contracts/api';
 const NETWORK_CACHE_MS = 60_000;
 const JWKS_TTL_MS = 10 * 60_000;
 const CLOCK_TOLERANCE_S = 30;
+const JWKS_TIMEOUT_MS = 5_000;
+const AUTH_TIMEOUT_MS = 8_000;
+
+/**
+ * Reject after `ms` with our own timer. fetch's AbortSignal alone has been seen to never fire on Vercel,
+ * and a hung JWKS download is shared by every authed request on the instance, so it must not be trusted.
+ */
+function deadline<T>(p: Promise<T>, ms: number, label: string): Promise<T> {
+  let timer: ReturnType<typeof setTimeout> | undefined;
+  const timeout = new Promise<never>((_, reject) => {
+    timer = setTimeout(() => reject(new Error(`${label} timed out after ${ms}ms`)), ms);
+  });
+  return Promise.race([p, timeout]).finally(() => clearTimeout(timer));
+}
 
 export interface AuthedUser {
   userId: string;
@@ -46,22 +60,23 @@ let jwksInflight: Promise<Map<string, KeyObject>> | null = null;
 
 async function loadJwks(force = false): Promise<Map<string, KeyObject>> {
   if (!force && jwks && jwks.until > Date.now()) return jwks.keys;
-  jwksInflight ??= (async () => {
-    try {
-      const res = await fetch(`${env().url}/auth/v1/.well-known/jwks.json`, { signal: AbortSignal.timeout(5_000), cache: 'no-store' });
-      if (!res.ok) throw new Error(`jwks status ${res.status}`);
-      const body = (await res.json()) as { keys?: (NodeJwk & { kid?: string; alg?: string })[] };
-      const keys = new Map<string, KeyObject>();
-      for (const k of body.keys ?? []) {
-        if (k.kid && k.alg === 'ES256') keys.set(k.kid, createPublicKey({ key: k, format: 'jwk' }));
-      }
-      jwks = { keys, until: Date.now() + JWKS_TTL_MS };
-      return keys;
-    } finally {
-      jwksInflight = null;
+  const inflight = (jwksInflight ??= (async () => {
+    const res = await fetch(`${env().url}/auth/v1/.well-known/jwks.json`, { signal: AbortSignal.timeout(JWKS_TIMEOUT_MS), cache: 'no-store' });
+    if (!res.ok) throw new Error(`jwks status ${res.status}`);
+    const body = (await res.json()) as { keys?: (NodeJwk & { kid?: string; alg?: string })[] };
+    const keys = new Map<string, KeyObject>();
+    for (const k of body.keys ?? []) {
+      if (k.kid && k.alg === 'ES256') keys.set(k.kid, createPublicKey({ key: k, format: 'jwk' }));
     }
-  })();
-  return jwksInflight;
+    jwks = { keys, until: Date.now() + JWKS_TTL_MS };
+    return keys;
+  })());
+  try {
+    return await deadline(inflight, JWKS_TIMEOUT_MS, 'jwks');
+  } finally {
+    // Settled or abandoned: either way the next caller must start a fresh download, never join a stuck one.
+    if (jwksInflight === inflight) jwksInflight = null;
+  }
 }
 
 /** AuthedUser if the token verifies, 'invalid' if it is definitely bad, null if we can't decide locally. */
@@ -113,12 +128,16 @@ async function verifyWithAuthServer(token: string): Promise<AuthedUser | null> {
 
   const { url, key } = env();
   let res: Response;
+  let body: { id?: string };
   try {
-    res = await fetch(`${url}/auth/v1/user`, {
-      headers: { apikey: key, authorization: `Bearer ${token}` },
-      signal: AbortSignal.timeout(8_000),
-      cache: 'no-store',
-    });
+    ({ res, body } = await deadline((async () => {
+      const r = await fetch(`${url}/auth/v1/user`, {
+        headers: { apikey: key, authorization: `Bearer ${token}` },
+        signal: AbortSignal.timeout(AUTH_TIMEOUT_MS),
+        cache: 'no-store',
+      });
+      return { res: r, body: r.ok ? ((await r.json()) as { id?: string }) : {} };
+    })(), AUTH_TIMEOUT_MS, 'auth server'));
   } catch (e) {
     console.error('[auth] verify failed', (e as Error).message);
     throw new AppError('INTERNAL', 'Auth service unreachable');
@@ -128,7 +147,6 @@ async function verifyWithAuthServer(token: string): Promise<AuthedUser | null> {
     console.error('[auth] verify status', res.status);
     throw new AppError('INTERNAL', 'Auth service error');
   }
-  const body = (await res.json()) as { id?: string };
   if (!body.id) return null;
 
   if (cache.size > 5_000) cache.clear();
