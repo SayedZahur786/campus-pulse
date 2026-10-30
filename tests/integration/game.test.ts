@@ -7,6 +7,8 @@ import { PRESETS } from '@/lib/contracts/modes';
 import type { ModeId, Question, RoomSettings, RoomState } from '@/lib/contracts/types';
 
 const HAS_DB = !!process.env.SUPABASE_DB_URL;
+// Tests below run concurrently (one room each); give the shared pool a little headroom.
+process.env.DB_POOL_MAX = '8';
 
 // Imported lazily so the suite (and `pg`) never loads without a DB URL.
 const engine = () => import('@/lib/engine');
@@ -94,7 +96,7 @@ async function play(code: string, hostId: string, maxRounds = 99) {
   throw new Error('game did not finish in 80 steps');
 }
 
-describe.skipIf(!HAS_DB)('game engine against the shared DB', () => {
+describe.skipIf(!HAS_DB).concurrent('game engine against the shared DB', () => {
   afterAll(async () => {
     if (!HAS_DB) return;
     await (await deferMod()).flushDeferred();

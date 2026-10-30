@@ -471,6 +471,7 @@ export async function startGame(roomId: string, opts: { plan?: PlanItem[] } = {}
         raw = ai.pickQuestions({
           settings: room.settings, players: publicPlayers(players, room),
           generated: room.generated ?? undefined, count: room.settings.rounds,
+          rng: ai.seededRng(room.id),
         });
       } catch (e) {
         console.error('[engine] pickQuestions failed', (e as Error).message);
