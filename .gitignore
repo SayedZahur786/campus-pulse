@@ -49,3 +49,4 @@ contracts/broadcast/*/31337/
 test-results/
 playwright-report/
 .sessions/
+.playwright-mcp/
