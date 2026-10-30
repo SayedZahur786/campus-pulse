@@ -77,6 +77,9 @@ export async function generatePack(i: {
 
 // ---------------------------------------------------------------- pickQuestions
 
+/** Seeded PRNG for pickQuestions. S1: pass `rng: seededRng(roomId)` so rematches get a fresh plan. */
+export { seededRng } from './rng';
+
 export function pickQuestions(i: {
   settings: RoomSettings; players: PublicPlayer[]; generated?: Question[]; count: number; rng?: () => number;
 }): { mode: ModeId; question: Question; subjectId?: string }[] {

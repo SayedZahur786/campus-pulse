@@ -1,8 +1,7 @@
 import { afterEach, describe, expect, it } from 'vitest';
 import type { ModeId, PublicPlayer, Question, RoomSettings } from '@/lib/contracts/types';
 import { PRESETS } from '@/lib/contracts/modes';
-import { pickQuestions } from '@/lib/ai';
-import { seededRng } from '@/lib/ai/rng';
+import { pickQuestions, seededRng } from '@/lib/ai';
 
 const player = (id: string, isBot = false): PublicPlayer => ({
   id, nickname: id, avatar: '😎', score: 0, isHost: id === 'p1', isBot, online: true, hasCow: false,
@@ -28,6 +27,12 @@ describe('pickQuestions', () => {
     expect(c).toEqual(d);
     const e = pickQuestions({ settings: settings(), players: PLAYERS, count: 8, rng: seededRng(43) });
     expect(e.map((r) => r.question.id)).not.toEqual(a.map((r) => r.question.id));
+  });
+
+  it('a room-id seeded rng gives different plans for a rematch with the same settings', () => {
+    const a = pickQuestions({ settings: settings(), players: PLAYERS, count: 8, rng: seededRng('room-a') });
+    const b = pickQuestions({ settings: settings(), players: PLAYERS, count: 8, rng: seededRng('room-b') });
+    expect(a.map((r) => r.question.id)).not.toEqual(b.map((r) => r.question.id));
   });
 
   it('returns exactly count rounds and rotates the playlist in order', () => {
