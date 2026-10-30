@@ -293,14 +293,6 @@ export async function setHostLine(roundId: string, line: string): Promise<void> 
   );
 }
 
-export async function setAnchor(i: { roundId: string; root: string; leaves: string[]; txHash: string; chainId: number }): Promise<void> {
-  await db().query(`update rounds set anchor_tx = $2 where id = $1`, [i.roundId, i.txHash]);
-  await db().query(
-    `insert into anchors (round_id, root, leaves, tx_hash, chain_id) values ($1, $2, $3, $4, $5)`,
-    [i.roundId, i.root, json(i.leaves), i.txHash, i.chainId],
-  );
-}
-
 // ---------- submissions ----------
 
 const SUB_COLS = 'id, round_id, user_id, kind, payload, salt, commit_hash, flagged, created_at';

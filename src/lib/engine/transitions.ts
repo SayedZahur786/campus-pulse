@@ -35,7 +35,6 @@ import { normalize, seededRng, templateQuestion, withTimeout } from './util';
 /** Submissions arriving this long after phase_ends_at are rejected (network latency allowance). */
 const SUBMIT_GRACE_MS = 1_500;
 const ANCHOR_TIMEOUT_MS = 30_000;
-const DEFAULT_CHAIN_ID = 84532; // Base Sepolia
 
 const ballotId = customAlphabet('abcdefghijkmnpqrstuvwxyz23456789', 8);
 const BOT_TEXTS = ['Maggi', 'chai', 'sleep', 'debugging', 'biryani', 'vada pav', 'one more episode', 'ship it'];
@@ -382,15 +381,12 @@ async function reveal(c: Queryable, room: RoomRow, round: RoundRow, players: Pla
 
   if (root && room.settings.anchor && process.env.ANCHOR_ENABLED === 'true') {
     const anchoredRoot = root;
+    // anchorRoot persists the anchors row + rounds.anchor_tx and pings clients itself (idempotent per round).
     effects.push(() => defer('anchor', async () => {
-      const { txHash } = await withTimeout(
+      await withTimeout(
         () => chain.anchorRoot({ roundId: round.id, roomId: room.id, roundIdx: round.idx, root: anchoredRoot, leaves }),
         ANCHOR_TIMEOUT_MS, {} as { txHash?: string }, 'anchorRoot',
       );
-      if (!txHash) return;
-      await repo.setAnchor({ roundId: round.id, root: anchoredRoot, leaves, txHash,
-        chainId: Number(process.env.ANCHOR_CHAIN_ID ?? DEFAULT_CHAIN_ID) || DEFAULT_CHAIN_ID });
-      await bumpAndBroadcast(room.id, room.code);
     }));
   }
 }
