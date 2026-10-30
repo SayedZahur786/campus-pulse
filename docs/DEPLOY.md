@@ -26,6 +26,8 @@ Vercel (Next.js) + Supabase (Postgres, anonymous auth, Realtime). Chain anchorin
 | `DB_POOL_MAX` | `1` (serverless: one connection per function instance) |
 | `ANTHROPIC_API_KEY` | optional; empty = template host lines and seed packs |
 | `AI_MODEL_FAST` / `AI_MODEL_SMART` | `claude-haiku-5-5` / `claude-sonnet-5-5` |
+| `OPENAI_API_KEY` | optional; used only when `ANTHROPIC_API_KEY` is empty |
+| `OPENAI_MODEL_FAST` / `OPENAI_MODEL_SMART` | `gpt-5.4-mini` / `gpt-5.5` (optional overrides) |
 | `AI_MOCK` | `false` |
 | `P1_MODES` | `true` (Turing + Bluff) or `false` |
 | `ANCHOR_ENABLED` | `true` only after the contract is deployed and the relayer is funded |

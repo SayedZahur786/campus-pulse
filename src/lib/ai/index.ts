@@ -1,5 +1,5 @@
 // AI host, content packs and moderation (S4). Signatures are FROZEN (docs/MASTER_PLAN.md §6.5).
-// With AI_MOCK=true or no ANTHROPIC_API_KEY every function is deterministic, instant and offline.
+// With AI_MOCK=true or no ANTHROPIC_API_KEY / OPENAI_API_KEY every function is deterministic, instant and offline.
 // With a key, each call has a hard timeout and falls back to the same deterministic path on any failure.
 import { z } from 'zod';
 import type {

@@ -23,13 +23,16 @@ describe('AI switch', () => {
   });
 
   it('missing key behaves exactly like AI_MOCK=true', () => {
-    const saved = { mock: process.env.AI_MOCK, key: process.env.ANTHROPIC_API_KEY };
+    const saved = { mock: process.env.AI_MOCK, key: process.env.ANTHROPIC_API_KEY, openai: process.env.OPENAI_API_KEY };
     process.env.AI_MOCK = 'false';
     process.env.ANTHROPIC_API_KEY = '';
+    process.env.OPENAI_API_KEY = '';
     expect(aiEnabled()).toBe(false);
     process.env.AI_MOCK = saved.mock;
-    if (saved.key === undefined) delete process.env.ANTHROPIC_API_KEY;
-    else process.env.ANTHROPIC_API_KEY = saved.key;
+    for (const [k, v] of [['ANTHROPIC_API_KEY', saved.key], ['OPENAI_API_KEY', saved.openai]] as const) {
+      if (v === undefined) delete process.env[k];
+      else process.env[k] = v;
+    }
   });
 });
 
