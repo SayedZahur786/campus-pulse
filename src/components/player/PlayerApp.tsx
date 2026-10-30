@@ -9,6 +9,7 @@ import { Logo } from '@/components/shared';
 import type { RoomState, SubmitBody } from '@/lib/contracts/types';
 import { getExtraFixture } from '@/lib/mock/extra-s2';
 import { useRoom } from '@/lib/realtime/useRoom';
+import { sendReaction } from '@/components/reveal/reactions';
 import { EndedScreen } from './EndedScreen';
 import { Lobby } from './Lobby';
 import { phaseKey, pickScreen, safeSeconds, shouldAutoAdvance, type Screen } from './logic';
@@ -54,10 +55,12 @@ export function PlayerApp({ code }: { code: string }) {
     [actions],
   );
 
-  const onReact = useCallback((emoji: string) => {
-    // TODO(lead): wire sendReaction — `sendReaction(code, emoji)` from '@/components/reveal/reactions'.
-    void emoji;
-  }, []);
+  const onReact = useCallback(
+    (emoji: string) => {
+      if (!mock) void sendReaction(code, emoji);
+    },
+    [code, mock],
+  );
 
   return (
     <main className="relative h-dvh overflow-hidden font-sans" style={{ paddingTop: 'env(safe-area-inset-top)' }}>

@@ -1,12 +1,14 @@
-// S3. Data source for OG images. Fixtures for code TEST1; real rooms come from the engine after the S1 merge.
+// S3. Data source for OG images. Fixtures for code TEST1; real rooms come from the engine.
 import 'server-only';
 import type { RoomState } from '@/lib/contracts/types';
 import { FIXTURES } from '@/lib/mock/fixtures';
+import { getRoomState } from '@/lib/engine/state';
 
 export async function loadRoom(code: string): Promise<RoomState | null> {
   const upper = code.toUpperCase();
   if (upper === 'TEST1') return FIXTURES.ended;
-  // TODO(lead): after S1 merges, replace the line below with:
-  //   return (await import('@/lib/engine/state')).getRoomState(upper, null).catch(() => null);
-  return null;
+  return getRoomState(upper, null).catch((e: unknown) => {
+    console.error('[og] getRoomState failed', (e as Error).message);
+    return null;
+  });
 }

@@ -5,8 +5,7 @@ import { AnimatePresence, motion } from 'motion/react';
 import { Button } from '@/components/ui/button';
 import type { RoomState } from '@/lib/contracts/types';
 import { cn } from '@/lib/utils';
-// TODO(lead): swap for `import { Reveal } from '@/components/reveal'` at merge (same props).
-import { RevealPlaceholder as Reveal } from './RevealPlaceholder';
+import { Reveal } from '@/components/reveal';
 import { Leaderboard } from './Leaderboard';
 import { myDelta, vibrate } from './logic';
 import { ReactionBar } from './ReactionBar';
