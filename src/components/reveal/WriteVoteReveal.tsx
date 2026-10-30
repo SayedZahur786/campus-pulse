@@ -1,6 +1,7 @@
 // S3. write_vote reveal: cards flip one by one, voter avatars fly in, then the author; seat pick crown,
 // Turing AI glitch, Bluff truth glow, removed 🚫.
 'use client';
+import { useEffect, useRef } from 'react';
 import { AnimatePresence, motion } from 'motion/react';
 import type { RevealPayload } from '@/lib/contracts/types';
 import { cn } from '@/lib/utils';
@@ -19,6 +20,13 @@ export function WriteVoteReveal({
   const done = stage >= ordered.length * 2;
   useConfetti(done && maxVotes > 0, stageKey);
 
+  // Keep the card being revealed in view (the winner comes last, usually below the fold on phones).
+  const cards = useRef<(HTMLDivElement | null)[]>([]);
+  useEffect(() => {
+    const current = cards.current[Math.min(Math.floor(stage / 2), ordered.length - 1)];
+    current?.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+  }, [stage, ordered.length]);
+
   return (
     <div className={cn('flex w-full flex-col', size === 'screen' ? 'gap-5' : 'gap-2')}>
       {ordered.map((e, i) => {
@@ -28,6 +36,9 @@ export function WriteVoteReveal({
         return (
           <motion.div
             key={e.id}
+            ref={(el) => {
+              cards.current[i] = el;
+            }}
             initial={{ rotateX: 90, opacity: 0 }}
             animate={shown ? { rotateX: 0, opacity: 1 } : { rotateX: 90, opacity: 0 }}
             transition={{ type: 'spring', stiffness: 220, damping: 20 }}
