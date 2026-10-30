@@ -99,6 +99,13 @@
     min-height: 100dvh;
     overscroll-behavior: none;
   }
+  ::selection {
+    background: var(--pink);
+    color: var(--background);
+  }
+  input, textarea {
+    caret-color: var(--pink);
+  }
   h1, h2, h3, .font-display {
     font-family: var(--font-space-grotesk), system-ui, sans-serif;
   }

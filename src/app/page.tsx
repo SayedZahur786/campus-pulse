@@ -4,6 +4,7 @@ import { useState } from 'react';
 import Link from 'next/link';
 import { useRouter } from 'next/navigation';
 import { toast } from 'sonner';
+import { ChevronRight, Tv } from 'lucide-react';
 import { Logo } from '@/components/shared';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
@@ -78,7 +79,7 @@ export default function Home() {
       </header>
 
       <section className="flex flex-col gap-3">
-        <h1 className="text-4xl font-bold leading-tight">
+        <h1 className="text-4xl leading-[1.05] font-bold tracking-[-0.025em] text-balance">
           Party games for your group. <span className="text-pink">AI hosts.</span> Phones are controllers.
         </h1>
         <p className="text-muted-foreground">Join with a code in 10 seconds. No app, no signup. 18+ only.</p>
@@ -86,7 +87,7 @@ export default function Home() {
 
       <section className="flex flex-col gap-3">
         <Button size="lg" className="h-14 text-lg font-bold" onClick={() => setStartOpen(true)} data-testid="start-room">
-          🎉 Start a game
+          Start a game
         </Button>
         <form onSubmit={join} className="flex gap-2">
           <Input
@@ -105,31 +106,40 @@ export default function Home() {
         </form>
       </section>
 
-      <section className="flex flex-col gap-3">
+      <section className="flex flex-col gap-2">
         <h2 className="text-lg font-semibold">Pick a vibe</h2>
-        <div className="grid grid-cols-2 gap-3">
+        <ul className="flex flex-col divide-y divide-border overflow-hidden rounded-2xl bg-surface">
           {(Object.keys(PRESETS) as PresetId[]).map((id) => (
-            <button
-              key={id}
-              type="button"
-              onClick={() => {
-                setPreset(id);
-                setStartOpen(true);
-              }}
-              className={cn('flex min-h-32 flex-col gap-1 rounded-2xl bg-surface p-3 text-left transition active:scale-[0.98]',
-                preset === id && 'ring-2 ring-pink')}
-              data-testid={`preset-${id}`}
-            >
-              <span className="text-xl">{PRESETS[id].playlist.slice(0, 4).map((m) => MODES[m].emoji).join('')}</span>
-              <span className="font-display font-bold">{PRESETS[id].name}</span>
-              <span className="text-xs text-muted-foreground">{PRESET_BLURBS[id]}</span>
-            </button>
+            <li key={id}>
+              <button
+                type="button"
+                onClick={() => {
+                  setPreset(id);
+                  setStartOpen(true);
+                }}
+                className={cn(
+                  'flex w-full items-center gap-3 px-4 py-3.5 text-left transition-colors hover:bg-white/[0.03] focus-visible:bg-white/[0.05] focus-visible:outline-none active:bg-white/[0.06]',
+                  preset === id && 'bg-pink/[0.07]',
+                )}
+                aria-pressed={preset === id}
+                data-testid={`preset-${id}`}
+              >
+                <span className="flex min-w-0 flex-1 flex-col gap-0.5">
+                  <span className={cn('font-display text-[1.05rem] font-bold', preset === id && 'text-pink')}>{PRESETS[id].name}</span>
+                  <span className="text-sm text-muted-foreground">{PRESET_BLURBS[id]}</span>
+                  <span className="truncate text-xs text-muted-foreground/70">
+                    {PRESETS[id].playlist.slice(0, 4).map((m) => MODES[m].name).join(' · ')}
+                  </span>
+                </span>
+                <ChevronRight className="size-5 shrink-0 text-muted-foreground" aria-hidden />
+              </button>
+            </li>
           ))}
-        </div>
+        </ul>
       </section>
 
       <section className="rounded-2xl bg-surface p-4">
-        <h2 className="font-semibold">📺 Open the big screen</h2>
+        <h2 className="flex items-center gap-2 font-semibold"><Tv className="size-5 text-yellow" aria-hidden /> Open the big screen</h2>
         <p className="mb-3 text-sm text-muted-foreground">On a laptop or TV: shows the QR, the question and the reveals.</p>
         <form onSubmit={openScreen} className="flex gap-2">
           <Input
