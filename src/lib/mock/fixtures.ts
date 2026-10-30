@@ -203,7 +203,7 @@ function roundState({ mode, phase, revealKey, submitted = [], me, meId = ME }: R
     mode,
     family: def.family,
     phase,
-    phaseEndsAt: phase === 'reveal' ? '2026-10-30T20:00:12.000Z' : `2026-10-30T20:00:${String(def.timers[phase] ?? 20).padStart(2, '0')}.000Z`,
+    phaseEndsAt: new Date(Date.parse(NOW) + (def.timers[phase] ?? 20) * 1000).toISOString(),
     question: QUESTIONS[mode],
     submittedIds: submitted,
     ballot: phase === 'vote' ? ballot : undefined,
