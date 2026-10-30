@@ -29,7 +29,7 @@ import * as writeVote from './families/writeVote';
 import { behaviour, kindForPhase, nextPhase, phaseSeconds } from './modes';
 import * as repo from './repo';
 import type { PlanItem, PlayerRow, RoomRow, RoundRow } from './repo';
-import { mergeStats, type PrivateEntry, type ScoreResult } from './types';
+import { mergeStats, type ScoreResult } from './types';
 import { normalize, seededRng, templateQuestion, withTimeout } from './util';
 
 /** Submissions arriving this long after phase_ends_at are rejected (network latency allowance). */

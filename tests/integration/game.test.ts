@@ -7,8 +7,8 @@ import { PRESETS } from '@/lib/contracts/modes';
 import type { ModeId, Question, RoomSettings, RoomState } from '@/lib/contracts/types';
 
 const HAS_DB = !!process.env.SUPABASE_DB_URL;
-// Tests below run concurrently (one room each); give the shared pool a little headroom.
-process.env.DB_POOL_MAX = '8';
+// Tests below run concurrently (one room each); keep the pool small: the Supabase session pooler allows only 15 clients across every session.
+process.env.DB_POOL_MAX = '4';
 
 // Imported lazily so the suite (and `pg`) never loads without a DB URL.
 const engine = () => import('@/lib/engine');
@@ -100,11 +100,10 @@ describe.skipIf(!HAS_DB).concurrent('game engine against the shared DB', () => {
   afterAll(async () => {
     if (!HAS_DB) return;
     await (await deferMod()).flushDeferred();
-    const { deleteRoom } = await repo();
-    for (const id of created) await deleteRoom(id).catch(() => {});
     const { db } = await import('@/lib/server/db');
+    await db().query('delete from rooms where id = any($1::uuid[])', [created]).catch((e: Error) => console.error('cleanup failed', e.message));
     await db().end().catch(() => {});
-  });
+  }, 120_000);
 
   for (const mode of ['hot_seat', 'pitch_battle', 'herd', 'most_likely', 'mind_reader', 'turing', 'bluff'] as ModeId[]) {
     it(`plays one ${mode} round with host + 3 bots, no stuck phases`, async () => {
