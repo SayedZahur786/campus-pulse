@@ -11,7 +11,7 @@ export const spiceSchema = z.union([z.literal(0), z.literal(1), z.literal(2)]);
 export const roomSettingsSchema = z.object({
   preset: presetIdSchema,
   playlist: z.array(modeIdSchema).min(1).max(7),
-  rounds: z.union([z.literal(5), z.literal(8), z.literal(12)]),
+  rounds: z.union([z.literal(5), z.literal(8), z.literal(12), z.literal(20)]),
   pack: packIdSchema,
   spice: spiceSchema,
   vibe: z.string().trim().max(200).optional(),

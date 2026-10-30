@@ -3,7 +3,7 @@
 // Room
 export const MAX_PLAYERS = 12;
 export const MIN_PLAYERS = 3;
-export const ROUND_OPTIONS = [5, 8, 12] as const;
+export const ROUND_OPTIONS = [5, 8, 12, 20] as const;
 export const DEFAULT_ROUNDS = 8;
 export const ONLINE_WINDOW_MS = 15_000;
 export const LAST_SEEN_THROTTLE_MS = 5_000;

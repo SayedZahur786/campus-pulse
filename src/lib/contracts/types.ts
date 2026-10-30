@@ -9,7 +9,7 @@ export type PresetId = 'party_mix' | 'hacker_house' | 'trip' | 'campus';
 export interface RoomSettings {
   preset: PresetId;
   playlist: ModeId[];
-  rounds: 5 | 8 | 12;
+  rounds: 5 | 8 | 12 | 20;
   pack: PackId;
   spice: Spice;
   vibe?: string;                 // "6 SST juniors on a Goa trip, cricket + hackathons"

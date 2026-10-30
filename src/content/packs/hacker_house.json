@@ -2,799 +2,662 @@
   {
     "id": "hh-hs-001",
     "mode": "hot_seat",
-    "text": "{subject}'s startup pivots for the fifth time. What does it do now?",
+    "text": "What's {subject}'s most-used app?",
     "spice": 0,
     "pack": "hacker_house"
   },
   {
     "id": "hh-hs-002",
     "mode": "hot_seat",
-    "text": "{subject} gets 2 minutes on stage at demo day. Opening line?",
-    "spice": 0,
+    "text": "{subject} replies \"Gn\" at 4 AM. What were they actually doing?",
+    "spice": 1,
     "pack": "hacker_house"
   },
   {
     "id": "hh-hs-003",
     "mode": "hot_seat",
-    "text": "What does {subject}'s Friday 6pm commit message say?",
+    "text": "{subject}'s role in the team: coder, pitcher or vibe manager?",
     "spice": 0,
     "pack": "hacker_house"
   },
   {
     "id": "hh-hs-004",
     "mode": "hot_seat",
-    "text": "{subject} gets rejected by a VC. What's the LinkedIn post title?",
-    "spice": 1,
+    "text": "{subject} says \"bas 5 min\". How long does it really take?",
+    "spice": 0,
     "pack": "hacker_house"
   },
   {
     "id": "hh-hs-005",
     "mode": "hot_seat",
-    "text": "What is {subject}'s AI agent secretly doing in the background?",
-    "spice": 0,
+    "text": "{subject}'s LinkedIn headline after this hackathon?",
+    "spice": 1,
     "pack": "hacker_house"
   },
   {
     "id": "hh-hs-006",
     "mode": "hot_seat",
-    "text": "{subject} is stuck at Silk Board for 3 hours. What do they build?",
+    "text": "{subject}'s demo breaks on stage. What's the excuse?",
     "spice": 0,
     "pack": "hacker_house"
   },
   {
     "id": "hh-hs-007",
     "mode": "hot_seat",
-    "text": "What's {subject}'s 3am Swiggy order during a hackathon?",
+    "text": "What sticker does {subject} send most?",
     "spice": 0,
     "pack": "hacker_house"
   },
   {
     "id": "hh-hs-008",
     "mode": "hot_seat",
-    "text": "{subject} runs standup for a day. First new rule?",
+    "text": "{subject} gets the mic for 1 minute. What do they talk about?",
     "spice": 0,
     "pack": "hacker_house"
   },
   {
     "id": "hh-hs-009",
     "mode": "hot_seat",
-    "text": "{subject} launches a meme coin. What's it called?",
-    "spice": 1,
+    "text": "What would {subject} do with ₹1 crore of AI credits?",
+    "spice": 0,
     "pack": "hacker_house"
   },
   {
     "id": "hh-hs-010",
     "mode": "hot_seat",
-    "text": "What's the one bug {subject} will never admit they caused?",
+    "text": "{subject}'s group-chat typing style in one line?",
     "spice": 1,
     "pack": "hacker_house"
   },
   {
     "id": "hh-hs-011",
     "mode": "hot_seat",
-    "text": "{subject} becomes a VC. What's their only investment thesis?",
+    "text": "{subject}'s 3 AM order?",
     "spice": 0,
     "pack": "hacker_house"
   },
   {
     "id": "hh-hs-012",
     "mode": "hot_seat",
-    "text": "What's {subject}'s excuse for missing standup again?",
-    "spice": 1,
-    "pack": "hacker_house"
-  },
-  {
-    "id": "hh-hs-013",
-    "mode": "hot_seat",
-    "text": "{subject}'s GitHub bio, written honestly?",
-    "spice": 1,
-    "pack": "hacker_house"
-  },
-  {
-    "id": "hh-hs-014",
-    "mode": "hot_seat",
-    "text": "{subject} gets 30 seconds with their founder idol. What do they ask?",
-    "spice": 0,
-    "pack": "hacker_house"
-  },
-  {
-    "id": "hh-hs-015",
-    "mode": "hot_seat",
-    "text": "What will {subject}'s cofounder breakup be about?",
-    "spice": 1,
-    "pack": "hacker_house"
-  },
-  {
-    "id": "hh-hs-016",
-    "mode": "hot_seat",
-    "text": "{subject} writes the hacker house rules. What's rule #1?",
-    "spice": 0,
-    "pack": "hacker_house"
-  },
-  {
-    "id": "hh-hs-017",
-    "mode": "hot_seat",
-    "text": "What does {subject} mutter during a production outage?",
-    "spice": 0,
-    "pack": "hacker_house"
-  },
-  {
-    "id": "hh-hs-018",
-    "mode": "hot_seat",
-    "text": "{subject} raises ₹50 crore. First useless thing they buy for the office?",
-    "spice": 0,
-    "pack": "hacker_house"
-  },
-  {
-    "id": "hh-hs-019",
-    "mode": "hot_seat",
-    "text": "What's {subject}'s dating app bio, startup edition?",
-    "spice": 2,
-    "pack": "hacker_house"
-  },
-  {
-    "id": "hh-hs-020",
-    "mode": "hot_seat",
-    "text": "What would {subject} name the hacker house WiFi?",
-    "spice": 0,
-    "pack": "hacker_house"
-  },
-  {
-    "id": "hh-he-001",
-    "mode": "herd",
-    "text": "Best 3am hackathon snack?",
-    "spice": 0,
-    "pack": "hacker_house"
-  },
-  {
-    "id": "hh-he-002",
-    "mode": "herd",
-    "text": "Most overused word in a pitch deck?",
-    "spice": 0,
-    "pack": "hacker_house"
-  },
-  {
-    "id": "hh-he-003",
-    "mode": "herd",
-    "text": "Worst day of the week to deploy?",
-    "spice": 0,
-    "pack": "hacker_house"
-  },
-  {
-    "id": "hh-he-004",
-    "mode": "herd",
-    "text": "Most overrated programming language?",
-    "spice": 1,
-    "pack": "hacker_house"
-  },
-  {
-    "id": "hh-he-005",
-    "mode": "herd",
-    "text": "First thing you say when prod goes down?",
-    "spice": 1,
-    "pack": "hacker_house"
-  },
-  {
-    "id": "hh-he-006",
-    "mode": "herd",
-    "text": "Best drink for an all-nighter?",
-    "spice": 0,
-    "pack": "hacker_house"
-  },
-  {
-    "id": "hh-he-007",
-    "mode": "herd",
-    "text": "Most common standup excuse?",
-    "spice": 0,
-    "pack": "hacker_house"
-  },
-  {
-    "id": "hh-he-008",
-    "mode": "herd",
-    "text": "Emoji every founder overuses on LinkedIn?",
-    "spice": 1,
-    "pack": "hacker_house"
-  },
-  {
-    "id": "hh-he-009",
-    "mode": "herd",
-    "text": "Worst traffic junction in Bangalore?",
-    "spice": 0,
-    "pack": "hacker_house"
-  },
-  {
-    "id": "hh-he-010",
-    "mode": "herd",
-    "text": "Most hyped tech buzzword right now?",
-    "spice": 0,
-    "pack": "hacker_house"
-  },
-  {
-    "id": "hh-he-011",
-    "mode": "herd",
-    "text": "One word every VC loves to hear?",
-    "spice": 0,
-    "pack": "hacker_house"
-  },
-  {
-    "id": "hh-he-012",
-    "mode": "herd",
-    "text": "Favourite code editor?",
-    "spice": 0,
-    "pack": "hacker_house"
-  },
-  {
-    "id": "hh-he-013",
-    "mode": "herd",
-    "text": "Must-have item on a hackathon desk?",
-    "spice": 0,
-    "pack": "hacker_house"
-  },
-  {
-    "id": "hh-he-014",
-    "mode": "herd",
-    "text": "Best excuse for a missed deadline?",
-    "spice": 1,
-    "pack": "hacker_house"
-  },
-  {
-    "id": "hh-ml-001",
-    "mode": "most_likely",
-    "text": "Most likely to deploy to prod on a Friday evening?",
-    "spice": 0,
-    "pack": "hacker_house"
-  },
-  {
-    "id": "hh-ml-002",
-    "mode": "most_likely",
-    "text": "Most likely to pivot to AI by next week?",
-    "spice": 0,
-    "pack": "hacker_house"
-  },
-  {
-    "id": "hh-ml-003",
-    "mode": "most_likely",
-    "text": "Most likely to write a LinkedIn post about a hackathon they lost?",
-    "spice": 1,
-    "pack": "hacker_house"
-  },
-  {
-    "id": "hh-ml-004",
-    "mode": "most_likely",
-    "text": "Most likely to raise a seed round with just a Figma file?",
-    "spice": 0,
-    "pack": "hacker_house"
-  },
-  {
-    "id": "hh-ml-005",
-    "mode": "most_likely",
-    "text": "Most likely to sleep under the desk during a hackathon?",
-    "spice": 0,
-    "pack": "hacker_house"
-  },
-  {
-    "id": "hh-ml-006",
-    "mode": "most_likely",
-    "text": "Most likely to have 47 unfinished side projects on GitHub?",
-    "spice": 0,
-    "pack": "hacker_house"
-  },
-  {
-    "id": "hh-ml-007",
-    "mode": "most_likely",
-    "text": "Most likely to reply \"works on my machine\"?",
-    "spice": 1,
-    "pack": "hacker_house"
-  },
-  {
-    "id": "hh-ml-008",
-    "mode": "most_likely",
-    "text": "Most likely to pitch to a VC while stuck at Silk Board?",
-    "spice": 0,
-    "pack": "hacker_house"
-  },
-  {
-    "id": "hh-ml-009",
-    "mode": "most_likely",
-    "text": "Most likely to name their startup with a missing vowel?",
-    "spice": 0,
-    "pack": "hacker_house"
-  },
-  {
-    "id": "hh-ml-010",
-    "mode": "most_likely",
-    "text": "Most likely to quit their job to \"build in public\"?",
-    "spice": 0,
-    "pack": "hacker_house"
-  },
-  {
-    "id": "hh-ml-011",
-    "mode": "most_likely",
-    "text": "Most likely to blame the intern for a broken build?",
-    "spice": 1,
-    "pack": "hacker_house"
-  },
-  {
-    "id": "hh-ml-012",
-    "mode": "most_likely",
-    "text": "Most likely to buy a domain before writing a line of code?",
-    "spice": 0,
-    "pack": "hacker_house"
-  },
-  {
-    "id": "hh-ml-013",
-    "mode": "most_likely",
-    "text": "Most likely to automate their own job with an AI agent?",
-    "spice": 0,
-    "pack": "hacker_house"
-  },
-  {
-    "id": "hh-ml-014",
-    "mode": "most_likely",
-    "text": "Most likely to lose the seed phrase to their crypto wallet?",
-    "spice": 1,
-    "pack": "hacker_house"
-  },
-  {
-    "id": "hh-ml-015",
-    "mode": "most_likely",
-    "text": "Most likely to call a 10-minute standup and talk for 40?",
-    "spice": 1,
-    "pack": "hacker_house"
-  },
-  {
-    "id": "hh-ml-016",
-    "mode": "most_likely",
-    "text": "Most likely to order Swiggy three times in one night?",
-    "spice": 0,
-    "pack": "hacker_house"
-  },
-  {
-    "id": "hh-ml-017",
-    "mode": "most_likely",
-    "text": "Most likely to ghost their cofounder right before demo day?",
-    "spice": 1,
-    "pack": "hacker_house"
-  },
-  {
-    "id": "hh-ml-018",
-    "mode": "most_likely",
-    "text": "Most likely to force push to main?",
-    "spice": 1,
-    "pack": "hacker_house"
-  },
-  {
-    "id": "hh-ml-019",
-    "mode": "most_likely",
-    "text": "Most likely to drink five filter coffees before noon?",
-    "spice": 0,
-    "pack": "hacker_house"
-  },
-  {
-    "id": "hh-ml-020",
-    "mode": "most_likely",
-    "text": "Most likely to fall for someone they met at a hackathon?",
-    "spice": 2,
-    "pack": "hacker_house"
-  },
-  {
-    "id": "hh-mr-001",
-    "mode": "mind_reader",
-    "text": "Have you ever deployed to production on a Friday?",
-    "spice": 0,
-    "pack": "hacker_house"
-  },
-  {
-    "id": "hh-mr-002",
-    "mode": "mind_reader",
-    "text": "Would you drop out to build a startup?",
-    "spice": 0,
-    "pack": "hacker_house"
-  },
-  {
-    "id": "hh-mr-003",
-    "mode": "mind_reader",
-    "text": "Have you ever pasted a Stack Overflow answer without reading it?",
-    "spice": 1,
-    "pack": "hacker_house"
-  },
-  {
-    "id": "hh-mr-004",
-    "mode": "mind_reader",
-    "text": "Would you trust an AI agent with your bank account?",
-    "spice": 0,
-    "pack": "hacker_house"
-  },
-  {
-    "id": "hh-mr-005",
-    "mode": "mind_reader",
-    "text": "Have you ever stayed awake for over 24 hours at a hackathon?",
-    "spice": 0,
-    "pack": "hacker_house"
-  },
-  {
-    "id": "hh-mr-006",
-    "mode": "mind_reader",
-    "text": "Would you take equity over salary at an early-stage startup?",
-    "spice": 0,
-    "pack": "hacker_house"
-  },
-  {
-    "id": "hh-mr-007",
-    "mode": "mind_reader",
-    "text": "Do you secretly enjoy standups?",
-    "spice": 0,
-    "pack": "hacker_house"
-  },
-  {
-    "id": "hh-mr-008",
-    "mode": "mind_reader",
-    "text": "Have you ever posted on LinkedIn just to look busy?",
-    "spice": 1,
-    "pack": "hacker_house"
-  },
-  {
-    "id": "hh-mr-009",
-    "mode": "mind_reader",
-    "text": "Have you ever owned crypto?",
-    "spice": 0,
-    "pack": "hacker_house"
-  },
-  {
-    "id": "hh-mr-010",
-    "mode": "mind_reader",
-    "text": "Would you move to Bangalore just for the startup scene?",
-    "spice": 0,
-    "pack": "hacker_house"
-  },
-  {
-    "id": "hh-mr-011",
-    "mode": "mind_reader",
-    "text": "Have you ever said a feature was \"almost done\" when it wasn't started?",
-    "spice": 1,
-    "pack": "hacker_house"
-  },
-  {
-    "id": "hh-mr-012",
-    "mode": "mind_reader",
-    "text": "Would you cofound a startup with your best friend?",
-    "spice": 0,
-    "pack": "hacker_house"
-  },
-  {
-    "id": "hh-mr-013",
-    "mode": "mind_reader",
-    "text": "Have you ever rage-quit a coding session and slammed the laptop shut?",
-    "spice": 0,
-    "pack": "hacker_house"
-  },
-  {
-    "id": "hh-mr-014",
-    "mode": "mind_reader",
-    "text": "Do you think you'd survive a year without Swiggy?",
-    "spice": 0,
-    "pack": "hacker_house"
-  },
-  {
-    "id": "hh-mr-015",
-    "mode": "mind_reader",
-    "text": "Have you ever pretended to understand a VC's question?",
-    "spice": 1,
-    "pack": "hacker_house"
-  },
-  {
-    "id": "hh-mr-016",
-    "mode": "mind_reader",
-    "text": "Would you go on a startup reality show to pitch?",
-    "spice": 0,
-    "pack": "hacker_house"
-  },
-  {
-    "id": "hh-mr-017",
-    "mode": "mind_reader",
-    "text": "Have you ever had a crush on someone from your hackathon team?",
-    "spice": 2,
-    "pack": "hacker_house"
-  },
-  {
-    "id": "hh-mr-018",
-    "mode": "mind_reader",
-    "text": "Do you have more than 20 browser tabs open right now?",
+    "text": "{subject}'s \"kal se pakka\" resolution?",
     "spice": 0,
     "pack": "hacker_house"
   },
   {
     "id": "hh-pb-001",
     "mode": "pitch_battle",
-    "text": "Swiggy, but it only delivers ___ to hackathons",
+    "text": "Pitch an app that ends \"bas 5 min aur\" forever.",
     "spice": 0,
     "pack": "hacker_house"
   },
   {
     "id": "hh-pb-002",
     "mode": "pitch_battle",
-    "text": "An AI agent that ___ during your standup",
+    "text": "Pitch a startup for people who reply \"Gn\" at 4 AM.",
     "spice": 0,
     "pack": "hacker_house"
   },
   {
     "id": "hh-pb-003",
     "mode": "pitch_battle",
-    "text": "A blockchain for tracking ___",
+    "text": "Pitch an AI that writes your excuse when you're late.",
     "spice": 0,
     "pack": "hacker_house"
   },
   {
     "id": "hh-pb-004",
     "mode": "pitch_battle",
-    "text": "An app that turns Silk Board traffic time into ___",
-    "spice": 0,
+    "text": "Pitch the app that tells you who left you on seen.",
+    "spice": 1,
     "pack": "hacker_house"
   },
   {
     "id": "hh-pb-005",
     "mode": "pitch_battle",
-    "text": "LinkedIn, but every post must be a ___",
+    "text": "Pitch an app for finding a teammate who actually codes.",
     "spice": 0,
     "pack": "hacker_house"
   },
   {
     "id": "hh-pb-006",
     "mode": "pitch_battle",
-    "text": "A SaaS that finally solves ___ for hacker houses",
+    "text": "Pitch an AI that sums up a 500-message group chat in one line.",
     "spice": 0,
     "pack": "hacker_house"
   },
   {
     "id": "hh-pb-007",
     "mode": "pitch_battle",
-    "text": "GitHub Copilot, but for ___",
+    "text": "Pitch a product for people whose AI credits ran out.",
     "spice": 0,
     "pack": "hacker_house"
   },
   {
     "id": "hh-pb-008",
     "mode": "pitch_battle",
-    "text": "A filter coffee subscription, but powered by ___",
+    "text": "Pitch an app that turns stickers into real conversation.",
     "spice": 0,
     "pack": "hacker_house"
   },
   {
     "id": "hh-pb-009",
     "mode": "pitch_battle",
-    "text": "A Web3 DAO that votes on ___",
+    "text": "Pitch an alarm that wakes a hacker after 3 Red Bulls.",
     "spice": 0,
     "pack": "hacker_house"
   },
   {
     "id": "hh-pb-010",
     "mode": "pitch_battle",
-    "text": "A VC fund that only invests in ___",
+    "text": "Pitch the app that finally fixes hackathon WiFi.",
     "spice": 0,
     "pack": "hacker_house"
   },
   {
     "id": "hh-pb-011",
     "mode": "pitch_battle",
-    "text": "A dating app that matches cofounders based on ___",
-    "spice": 1,
+    "text": "Pitch an app that splits one room fairly between 3 people.",
+    "spice": 0,
     "pack": "hacker_house"
   },
   {
     "id": "hh-pb-012",
     "mode": "pitch_battle",
-    "text": "A Chrome extension that hides ___ from your feed",
+    "text": "Pitch an AI teammate who never says \"bas 5 min\".",
     "spice": 0,
     "pack": "hacker_house"
   },
   {
     "id": "hh-pb-013",
     "mode": "pitch_battle",
-    "text": "A startup that rents out ___ by the hour in Koramangala",
+    "text": "Pitch a startup that turns your sleep debt into a token.",
     "spice": 0,
     "pack": "hacker_house"
   },
   {
     "id": "hh-pb-014",
     "mode": "pitch_battle",
-    "text": "An AI that writes ___ so you never have to again",
+    "text": "Pitch an app that finds who took your charger.",
     "spice": 0,
     "pack": "hacker_house"
   },
   {
     "id": "hh-pb-015",
     "mode": "pitch_battle",
-    "text": "Airbnb, but you can only rent out your ___",
+    "text": "Pitch a product that makes \"+1\" replies actually useful.",
     "spice": 0,
     "pack": "hacker_house"
   },
   {
     "id": "hh-pb-016",
     "mode": "pitch_battle",
-    "text": "A smartwatch that buzzes every time ___",
+    "text": "Pitch an AI that replies \"Verified\" on your behalf.",
     "spice": 0,
     "pack": "hacker_house"
   },
   {
     "id": "hh-pb-017",
     "mode": "pitch_battle",
-    "text": "A pitch deck generator, but it only uses ___",
-    "spice": 1,
+    "text": "Pitch a wearable that proves to your team you're coding.",
+    "spice": 0,
     "pack": "hacker_house"
   },
   {
     "id": "hh-pb-018",
     "mode": "pitch_battle",
-    "text": "A hackathon where the grand prize is ___",
+    "text": "Pitch a Crypto x AI app your mom would actually use.",
     "spice": 0,
     "pack": "hacker_house"
   },
   {
     "id": "hh-pb-019",
     "mode": "pitch_battle",
-    "text": "An NFT of every ___ you've ever made",
-    "spice": 1,
+    "text": "Pitch an app that ends \"deadline kya hai?\" questions for good.",
+    "spice": 0,
     "pack": "hacker_house"
   },
   {
     "id": "hh-pb-020",
     "mode": "pitch_battle",
-    "text": "Duolingo, but for learning ___",
+    "text": "Pitch a startup that matches hackers by sleep schedule.",
     "spice": 0,
     "pack": "hacker_house"
   },
   {
-    "id": "hh-pb-021",
-    "mode": "pitch_battle",
-    "text": "A dashboard that tracks your cofounder's ___",
-    "spice": 1,
-    "pack": "hacker_house"
-  },
-  {
-    "id": "hh-pb-022",
-    "mode": "pitch_battle",
-    "text": "A meme coin backed entirely by ___",
-    "spice": 1,
-    "pack": "hacker_house"
-  },
-  {
-    "id": "hh-pb-023",
-    "mode": "pitch_battle",
-    "text": "An HSR Layout startup that disrupts ___ forever",
+    "id": "hh-he-001",
+    "mode": "herd",
+    "text": "Excuse when the demo breaks?",
     "spice": 0,
     "pack": "hacker_house"
   },
   {
-    "id": "hh-pb-024",
-    "mode": "pitch_battle",
-    "text": "Slack, but every message is ___",
-    "spice": 1,
-    "pack": "hacker_house"
-  },
-  {
-    "id": "hh-pb-025",
-    "mode": "pitch_battle",
-    "text": "An accelerator exclusively for ___",
+    "id": "hh-he-002",
+    "mode": "herd",
+    "text": "Most common commit message?",
     "spice": 0,
     "pack": "hacker_house"
   },
   {
-    "id": "hh-pb-026",
-    "mode": "pitch_battle",
-    "text": "A robot that ___ at demo day so you can sleep in",
+    "id": "hh-he-003",
+    "mode": "herd",
+    "text": "First app you open after waking up?",
+    "spice": 0,
+    "pack": "hacker_house"
+  },
+  {
+    "id": "hh-he-004",
+    "mode": "herd",
+    "text": "Your most-used emoji?",
+    "spice": 0,
+    "pack": "hacker_house"
+  },
+  {
+    "id": "hh-he-005",
+    "mode": "herd",
+    "text": "Hackathon fuel?",
+    "spice": 0,
+    "pack": "hacker_house"
+  },
+  {
+    "id": "hh-he-006",
+    "mode": "herd",
+    "text": "\"Kal se pakka\" kya? One word.",
+    "spice": 0,
+    "pack": "hacker_house"
+  },
+  {
+    "id": "hh-he-007",
+    "mode": "herd",
+    "text": "Name for a test variable?",
+    "spice": 0,
+    "pack": "hacker_house"
+  },
+  {
+    "id": "hh-he-008",
+    "mode": "herd",
+    "text": "What do you need most right now?",
+    "spice": 0,
+    "pack": "hacker_house"
+  },
+  {
+    "id": "hh-he-009",
+    "mode": "herd",
+    "text": "Hackathon mood in one word?",
+    "spice": 0,
+    "pack": "hacker_house"
+  },
+  {
+    "id": "hh-he-010",
+    "mode": "herd",
+    "text": "Most-typed word in the group chat?",
+    "spice": 0,
+    "pack": "hacker_house"
+  },
+  {
+    "id": "hh-he-011",
+    "mode": "herd",
+    "text": "What do you say at 3 AM?",
+    "spice": 0,
+    "pack": "hacker_house"
+  },
+  {
+    "id": "hh-he-012",
+    "mode": "herd",
+    "text": "Your AI tool this week?",
+    "spice": 0,
+    "pack": "hacker_house"
+  },
+  {
+    "id": "hh-ml-001",
+    "mode": "most_likely",
+    "text": "Most likely to reply \"Verified\" without opening the link?",
+    "spice": 0,
+    "pack": "hacker_house"
+  },
+  {
+    "id": "hh-ml-002",
+    "mode": "most_likely",
+    "text": "Most likely to send 20 stickers in a row?",
+    "spice": 0,
+    "pack": "hacker_house"
+  },
+  {
+    "id": "hh-ml-003",
+    "mode": "most_likely",
+    "text": "Most likely to say \"Gn\" and stay online for 3 more hours?",
+    "spice": 0,
+    "pack": "hacker_house"
+  },
+  {
+    "id": "hh-ml-004",
+    "mode": "most_likely",
+    "text": "Most likely to ask the question that's already pinned?",
+    "spice": 0,
+    "pack": "hacker_house"
+  },
+  {
+    "id": "hh-ml-005",
+    "mode": "most_likely",
+    "text": "Most likely to know everyone's name by day 1?",
+    "spice": 0,
+    "pack": "hacker_house"
+  },
+  {
+    "id": "hh-ml-006",
+    "mode": "most_likely",
+    "text": "Most likely to sleep through the session after three Red Bulls?",
+    "spice": 0,
+    "pack": "hacker_house"
+  },
+  {
+    "id": "hh-ml-007",
+    "mode": "most_likely",
+    "text": "Most likely to say \"mere system pe chal raha tha\"?",
+    "spice": 0,
+    "pack": "hacker_house"
+  },
+  {
+    "id": "hh-ml-008",
+    "mode": "most_likely",
+    "text": "Most likely to burn all their AI credits by day 1?",
+    "spice": 0,
+    "pack": "hacker_house"
+  },
+  {
+    "id": "hh-ml-009",
+    "mode": "most_likely",
+    "text": "Most likely to leave someone on seen, then reply \"haan bolo\"?",
+    "spice": 1,
+    "pack": "hacker_house"
+  },
+  {
+    "id": "hh-ml-010",
+    "mode": "most_likely",
+    "text": "Most likely to be the quiet one who actually ships?",
+    "spice": 0,
+    "pack": "hacker_house"
+  },
+  {
+    "id": "hh-ml-011",
+    "mode": "most_likely",
+    "text": "Most likely to give a pitch more polished than the product?",
+    "spice": 1,
+    "pack": "hacker_house"
+  },
+  {
+    "id": "hh-ml-012",
+    "mode": "most_likely",
+    "text": "Most likely to have the next startup idea by tomorrow?",
+    "spice": 0,
+    "pack": "hacker_house"
+  },
+  {
+    "id": "hh-ml-013",
+    "mode": "most_likely",
+    "text": "Most likely to ask \"dost puchh rha\" about their own question?",
+    "spice": 0,
+    "pack": "hacker_house"
+  },
+  {
+    "id": "hh-ml-014",
+    "mode": "most_likely",
+    "text": "Most likely to be at the pool instead of the basement?",
+    "spice": 0,
+    "pack": "hacker_house"
+  },
+  {
+    "id": "hh-ml-015",
+    "mode": "most_likely",
+    "text": "Most likely to become the main character of the group chat?",
+    "spice": 0,
+    "pack": "hacker_house"
+  },
+  {
+    "id": "hh-mr-001",
+    "mode": "mind_reader",
+    "text": "Have you left a message unopened for days so you didn't have to reply?",
+    "spice": 0,
+    "pack": "hacker_house"
+  },
+  {
+    "id": "hh-mr-002",
+    "mode": "mind_reader",
+    "text": "Have you used ChatGPT to write a WhatsApp reply?",
+    "spice": 0,
+    "pack": "hacker_house"
+  },
+  {
+    "id": "hh-mr-003",
+    "mode": "mind_reader",
+    "text": "Is AI writing more than half your code this hackathon?",
+    "spice": 0,
+    "pack": "hacker_house"
+  },
+  {
+    "id": "hh-mr-004",
+    "mode": "mind_reader",
+    "text": "Have you pushed broken code and hoped nobody would notice?",
+    "spice": 1,
+    "pack": "hacker_house"
+  },
+  {
+    "id": "hh-mr-005",
+    "mode": "mind_reader",
+    "text": "Have you said \"almost done\" when it wasn't even started?",
+    "spice": 0,
+    "pack": "hacker_house"
+  },
+  {
+    "id": "hh-mr-006",
+    "mode": "mind_reader",
+    "text": "Did you read the whole pinned FAQ?",
+    "spice": 0,
+    "pack": "hacker_house"
+  },
+  {
+    "id": "hh-mr-007",
+    "mode": "mind_reader",
+    "text": "Have you replied \"Verified\" without checking?",
+    "spice": 0,
+    "pack": "hacker_house"
+  },
+  {
+    "id": "hh-mr-008",
+    "mode": "mind_reader",
+    "text": "Is the person next to you better at coding than you?",
+    "spice": 0,
+    "pack": "hacker_house"
+  },
+  {
+    "id": "hh-mr-009",
+    "mode": "mind_reader",
+    "text": "Would you pick a free hoodie over 6 hours of sleep?",
+    "spice": 0,
+    "pack": "hacker_house"
+  },
+  {
+    "id": "hh-mr-010",
+    "mode": "mind_reader",
+    "text": "Have you met someone here you'd build a startup with?",
+    "spice": 0,
+    "pack": "hacker_house"
+  },
+  {
+    "id": "hh-mr-011",
+    "mode": "mind_reader",
+    "text": "Have you already planned your next hackathon?",
+    "spice": 0,
+    "pack": "hacker_house"
+  },
+  {
+    "id": "hh-mr-012",
+    "mode": "mind_reader",
+    "text": "Are you a night owl rather than a morning person?",
     "spice": 0,
     "pack": "hacker_house"
   },
   {
     "id": "hh-tu-001",
     "mode": "turing",
-    "text": "Describe your startup idea in 5 words",
+    "text": "Describe your sleep schedule this week in one line.",
     "spice": 0,
     "pack": "hacker_house"
   },
   {
     "id": "hh-tu-002",
     "mode": "turing",
-    "text": "Your most recent commit message, honestly?",
+    "text": "What's your excuse when the demo breaks?",
     "spice": 0,
     "pack": "hacker_house"
   },
   {
     "id": "hh-tu-003",
     "mode": "turing",
-    "text": "Worst feature you've ever shipped?",
+    "text": "Introduce yourself the way you would in the group chat.",
     "spice": 0,
     "pack": "hacker_house"
   },
   {
     "id": "hh-tu-004",
     "mode": "turing",
-    "text": "Your go-to line when the live demo crashes?",
+    "text": "What did you last ask ChatGPT or Claude?",
     "spice": 0,
     "pack": "hacker_house"
   },
   {
     "id": "hh-tu-005",
     "mode": "turing",
-    "text": "Describe your hacker house in 6 words",
+    "text": "Describe your team in 5 words.",
     "spice": 0,
     "pack": "hacker_house"
   },
   {
     "id": "hh-tu-006",
     "mode": "turing",
-    "text": "Weirdest thing you've seen at a hackathon?",
+    "text": "What will you say if someone wakes you at 4 AM?",
     "spice": 0,
     "pack": "hacker_house"
   },
   {
     "id": "hh-tu-007",
     "mode": "turing",
-    "text": "Your honest LinkedIn headline?",
-    "spice": 1,
+    "text": "What's your team name and why?",
+    "spice": 0,
     "pack": "hacker_house"
   },
   {
     "id": "hh-tu-008",
     "mode": "turing",
-    "text": "What would you name your personal AI agent?",
+    "text": "Your project's pitch in one line?",
     "spice": 0,
     "pack": "hacker_house"
   },
   {
     "id": "hh-tu-009",
     "mode": "turing",
-    "text": "Worst piece of startup advice you've ever received?",
+    "text": "What did you eat today, in one line?",
     "spice": 0,
     "pack": "hacker_house"
   },
   {
     "id": "hh-tu-010",
     "mode": "turing",
-    "text": "What's in your 3am Swiggy cart right now?",
-    "spice": 1,
+    "text": "Describe your laptop's condition right now.",
+    "spice": 0,
     "pack": "hacker_house"
   },
   {
     "id": "hh-tu-011",
     "mode": "turing",
-    "text": "Your toxic trait as a teammate?",
-    "spice": 1,
+    "text": "What will you tell your parents about this trip?",
+    "spice": 0,
     "pack": "hacker_house"
   },
   {
     "id": "hh-tu-012",
     "mode": "turing",
-    "text": "One-line review of Bangalore traffic?",
+    "text": "One tip for someone at their first hackathon?",
     "spice": 0,
     "pack": "hacker_house"
   },
   {
-    "id": "hh-tu-013",
-    "mode": "turing",
-    "text": "What do you actually do during standup?",
-    "spice": 1,
-    "pack": "hacker_house"
-  },
-  {
-    "id": "hh-tu-014",
-    "mode": "turing",
-    "text": "Describe your codebase as a movie title",
+    "id": "hh-bl-001",
+    "mode": "bluff",
+    "text": "What was Instagram's original name?",
     "spice": 0,
-    "pack": "hacker_house"
+    "pack": "hacker_house",
+    "truth": "Burbn"
   },
   {
-    "id": "hh-tu-015",
-    "mode": "turing",
-    "text": "Your dream closing line at demo day?",
+    "id": "hh-bl-002",
+    "mode": "bluff",
+    "text": "Slack was first built as a side tool while making what?",
     "spice": 0,
-    "pack": "hacker_house"
+    "pack": "hacker_house",
+    "truth": "An online game called Glitch"
   },
   {
-    "id": "hh-tu-016",
-    "mode": "turing",
-    "text": "Most chaotic file in your Downloads folder?",
-    "spice": 1,
-    "pack": "hacker_house"
+    "id": "hh-bl-003",
+    "mode": "bluff",
+    "text": "What was YouTube's original idea?",
+    "spice": 0,
+    "pack": "hacker_house",
+    "truth": "A video dating site"
+  },
+  {
+    "id": "hh-bl-004",
+    "mode": "bluff",
+    "text": "First message ever sent over ARPANET?",
+    "spice": 0,
+    "pack": "hacker_house",
+    "truth": "LO (the system crashed)"
+  },
+  {
+    "id": "hh-bl-005",
+    "mode": "bluff",
+    "text": "What is the Python language named after?",
+    "spice": 0,
+    "pack": "hacker_house",
+    "truth": "Monty Python"
+  },
+  {
+    "id": "hh-bl-006",
+    "mode": "bluff",
+    "text": "What was Twitter's first name?",
+    "spice": 0,
+    "pack": "hacker_house",
+    "truth": "twttr"
+  },
+  {
+    "id": "hh-bl-007",
+    "mode": "bluff",
+    "text": "What did 10,000 BTC buy in 2010?",
+    "spice": 0,
+    "pack": "hacker_house",
+    "truth": "Two pizzas"
+  },
+  {
+    "id": "hh-bl-008",
+    "mode": "bluff",
+    "text": "What was the first computer \"bug\" actually?",
+    "spice": 0,
+    "pack": "hacker_house",
+    "truth": "A real moth"
+  },
+  {
+    "id": "hh-bl-009",
+    "mode": "bluff",
+    "text": "What does GPT stand for?",
+    "spice": 0,
+    "pack": "hacker_house",
+    "truth": "Generative Pre-trained Transformer"
+  },
+  {
+    "id": "hh-bl-010",
+    "mode": "bluff",
+    "text": "What is Goa's state animal?",
+    "spice": 0,
+    "pack": "hacker_house",
+    "truth": "Gaur (Indian bison)"
   }
 ]

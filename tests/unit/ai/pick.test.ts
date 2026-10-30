@@ -142,4 +142,14 @@ describe('pickQuestions', () => {
     const plan = pickQuestions({ settings: settings({ playlist: [] }), players: PLAYERS, count: 5, rng: seededRng(1) });
     expect(plan.map((r) => r.mode)).toEqual(PRESETS.party_mix.playlist);
   });
+
+  it('a 20-round Hacker House game plays each of its five modes four times, all from its own pack', () => {
+    process.env.P1_MODES = 'true';
+    const hh = settings({ preset: 'hacker_house', playlist: PRESETS.hacker_house.playlist, pack: 'hacker_house', spice: 1 });
+    const plan = pickQuestions({ settings: hh, players: PLAYERS, count: 20, rng: seededRng(7) });
+    expect(plan).toHaveLength(20);
+    for (const mode of PRESETS.hacker_house.playlist) expect(plan.filter((r) => r.mode === mode), mode).toHaveLength(4);
+    expect(plan.every((r) => r.question.pack === 'hacker_house')).toBe(true);
+    expect(new Set(plan.map((r) => r.question.id)).size).toBe(20);
+  });
 });

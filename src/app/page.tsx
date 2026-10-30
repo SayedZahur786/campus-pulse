@@ -27,7 +27,8 @@ const PRESET_BLURBS: Record<PresetId, string> = {
 function settingsFor(preset: PresetId): RoomSettings {
   const p = PRESETS[preset];
   // anchor=true asks for on-chain anchoring; the server only does it when ANCHOR_ENABLED=true.
-  return { preset, playlist: p.playlist, rounds: 8, pack: p.pack, spice: p.spice, anchor: true };
+  // Hacker House runs four rounds of each of its five modes.
+  return { preset, playlist: p.playlist, rounds: preset === 'hacker_house' ? 20 : 8, pack: p.pack, spice: p.spice, anchor: true };
 }
 
 function cleanCode(raw: string): string {
