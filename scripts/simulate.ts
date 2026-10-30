@@ -14,6 +14,7 @@ const POLL_MIN_MS = 700;
 const POLL_JITTER_MS = 600;
 const FAST_REVEAL_MS = 3_000;
 const MIN_PLAYERS_FOR_GAME = 3;
+const ROOM_STAGGER_MS = 3_000;
 
 const t0 = Date.now();
 const stamp = () => `[+${((Date.now() - t0) / 1000).toFixed(1).padStart(6)}s]`;
@@ -245,6 +246,8 @@ async function runRoom(r: number, args: SimArgs, sessions: SessionHandle[], anch
   }, 1_000);
 
   try {
+    await sleep(r * ROOM_STAGGER_MS); // rooms start a few seconds apart
+    room.lastProgressAt = Date.now();
     let joiners = bots;
     let expected = bots.length;
     if (args.code) {
@@ -258,13 +261,12 @@ async function runRoom(r: number, args: SimArgs, sessions: SessionHandle[], anch
       joiners = bots.slice(1);
     }
 
-    await Promise.all(
-      joiners.map(async (b) => {
-        const body: z.input<typeof joinBody> = profile(b.n);
-        await b.api.call('POST', `${roomPath(room.code)}/join`, body);
-        log(`[${room.code}] ${b.name} joined`);
-      }),
-    );
+    // Sequential joins, like people scanning a QR one after another (a burst of joins is not the real load).
+    for (const b of joiners) {
+      const body: z.input<typeof joinBody> = profile(b.n);
+      await b.api.call('POST', `${roomPath(room.code)}/join`, body);
+      log(`[${room.code}] ${b.name} joined`);
+    }
 
     if (!args.code && bots.length < MIN_PLAYERS_FOR_GAME) {
       for (let i = bots.length; i < MIN_PLAYERS_FOR_GAME; i++) {
