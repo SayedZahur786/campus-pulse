@@ -1,0 +1,43 @@
+name: Bug report
+description: Something broke during a game or in setup
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Create a Party Mix room with 4 players
+        2. Lock one phone during the Herd answer phase
+        3. ...
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where did it happen?
+      options:
+        - Phone controller (/play)
+        - Big screen (/screen)
+        - Join flow (/j)
+        - Landing page
+        - Local setup / tests
+    validations:
+      required: true
+  - type: input
+    id: mode
+    attributes:
+      label: Game mode and phase (if in a game)
+      placeholder: Hot Seat, vote phase
+  - type: input
+    id: device
+    attributes:
+      label: Device and browser
+      placeholder: Pixel 7, Chrome 131

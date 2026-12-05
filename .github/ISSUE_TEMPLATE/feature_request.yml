@@ -1,0 +1,20 @@
+name: Idea or feature request
+description: A new game mode, question pack, or improvement
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: The idea
+      description: What should exist, and which room is it for (hostel, hacker house, trip, campus)?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why would a group love it?
+  - type: textarea
+    id: example
+    attributes:
+      label: Example round or questions
+      placeholder: "Question: ...  What players do: ...  The reveal: ..."

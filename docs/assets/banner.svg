@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-labelledby="t d">
+  <title id="t">Campus Pulse</title>
+  <desc id="d">The Campus Pulse logo: a pulsing pink dot, the wordmark, and a live heartbeat line.</desc>
+  <defs>
+    <radialGradient id="glowPink" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#ff3d7f" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#ff3d7f" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowYellow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#ffd23f" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#ffd23f" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="line" x1="0" x2="1">
+      <stop offset="0" stop-color="#ff3d7f" stop-opacity="0"/>
+      <stop offset=".25" stop-color="#ff3d7f"/>
+      <stop offset=".7" stop-color="#ffd23f"/>
+      <stop offset="1" stop-color="#3dffb5"/>
+    </linearGradient>
+    <clipPath id="card"><rect width="1280" height="320" rx="28"/></clipPath>
+    <style>
+      .word { font: 700 92px 'Space Grotesk', 'Inter', -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; letter-spacing: -2.5px; }
+      .tag  { font: 600 22px 'Inter', -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; letter-spacing: 5px; }
+      .ring { transform-origin: 170px 160px; animation: ring 2.4s cubic-bezier(.2,.6,.3,1) infinite; }
+      .r2 { animation-delay: .8s; } .r3 { animation-delay: 1.6s; }
+      .core { transform-origin: 170px 160px; animation: beat 1.2s ease-in-out infinite; }
+      .dot { transform-origin: 926px 112px; animation: beat 1.2s ease-in-out infinite; }
+      .ecg { stroke-dasharray: 620; stroke-dashoffset: 620; animation: draw 2.4s linear infinite; }
+      .glowA { animation: drift 9s ease-in-out infinite alternate; }
+      .glowB { animation: drift 11s ease-in-out infinite alternate-reverse; }
+      @keyframes ring { 0% { transform: scale(.55); opacity: .9 } 100% { transform: scale(1.9); opacity: 0 } }
+      @keyframes beat { 0%, 100% { transform: scale(1) } 12% { transform: scale(1.14) } 24% { transform: scale(.97) } 36% { transform: scale(1.06) } }
+      @keyframes draw { 0% { stroke-dashoffset: 620 } 70% { stroke-dashoffset: 0; opacity: 1 } 100% { stroke-dashoffset: 0; opacity: 0 } }
+      @keyframes drift { from { transform: translate(0, 0) } to { transform: translate(60px, -20px) } }
+      @media (prefers-reduced-motion: reduce) { .ring, .core, .dot, .ecg, .glowA, .glowB { animation: none } .ecg { stroke-dashoffset: 0 } }
+    </style>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect width="1280" height="320" fill="#0b0b12"/>
+    <circle class="glowA" cx="260" cy="120" r="320" fill="url(#glowPink)"/>
+    <circle class="glowB" cx="1080" cy="260" r="300" fill="url(#glowYellow)"/>
+
+    <!-- logo mark -->
+    <circle class="ring" cx="170" cy="160" r="54" fill="none" stroke="#ff3d7f" stroke-width="3"/>
+    <circle class="ring r2" cx="170" cy="160" r="54" fill="none" stroke="#ff3d7f" stroke-width="3"/>
+    <circle class="ring r3" cx="170" cy="160" r="54" fill="none" stroke="#ff3d7f" stroke-width="3"/>
+    <g class="core">
+      <circle cx="170" cy="160" r="46" fill="#ff3d7f"/>
+      <path d="M134 162 h16 l8 -18 l12 36 l10 -26 l6 8 h20" fill="none" stroke="#0b0b12" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+
+    <!-- wordmark -->
+    <text class="word" x="268" y="188" fill="#f5f5fa" textLength="640" lengthAdjust="spacingAndGlyphs">Campus<tspan fill="#ff3d7f">Pulse</tspan></text>
+    <circle class="dot" cx="926" cy="112" r="11" fill="#ff3d7f"/>
+    <text class="tag" x="272" y="236" fill="#9a9ab0" textLength="636" lengthAdjust="spacing">AI-HOSTED PARTY GAMES · PHONES ARE THE CONTROLLERS</text>
+
+    <!-- heartbeat -->
+    <path d="M0 160 H38 l12 -30 l16 64 l14 -78 l14 64 l10 -20 H200" transform="translate(985 0)" fill="none" stroke="#2a2a3a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path class="ecg" d="M0 160 H38 l12 -30 l16 64 l14 -78 l14 64 l10 -20 H200" transform="translate(985 0)" fill="none" stroke="url(#line)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
